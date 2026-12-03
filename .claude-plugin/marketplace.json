@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "korean-humanizer",
+  "owner": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
+  "description": "korean-humanizer 를 Claude Code 플러그인으로 설치합니다.",
+  "plugins": [
+    {
+      "name": "korean-humanizer",
+      "source": "./",
+      "description": "AI가 쓴 티가 나는 한국어 글을 뜻은 그대로 두고 글쓴이 말투로 고치는 스킬.",
+      "license": "MIT",
+      "keywords": ["korean", "writing", "editing", "humanize", "ai-writing"]
+    }
+  ]
+}
