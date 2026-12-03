@@ -1,6 +1,6 @@
 # korean-humanizer
 
-AI가 쓴 티가 나는 한국어 글을 뜻은 그대로 두고 글쓴이 말투로 고치는 Claude Code 스킬입니다.
+AI 티가 나는 글을 뜻은 유지한 채로 사람처럼 고쳐주는 Claude Code 스킬입니다.
 
 공개 한국어 humanizer 네 개(im-not-ai, k-skill, korean-skills, dotoricode korean-humanizer)의 패턴 335개를 서로 대조해 합쳤습니다. 여기에 중고등학생 논설문과 Claude 글을 같은 과제로 비교해 찾은 Claude 버릇을 더했습니다.
 

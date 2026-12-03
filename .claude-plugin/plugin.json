@@ -1,7 +1,7 @@
 {
   "name": "korean-humanizer",
-  "description": "AI가 쓴 티가 나는 한국어 글을 뜻은 그대로 두고 글쓴이 말투로 고치는 스킬. 측정, 패턴 100가지, 문체 규칙, 내용 질문의 네 층과 고친 뒤 검문.",
-  "version": "1.0.0",
+  "description": "AI 티가 나는 글을 뜻은 유지한 채로 사람처럼 고쳐주는 Claude Code 스킬",
+  "version": "1.0.1",
   "author": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
   "homepage": "https://github.com/Sunlitkoreakorea/korean-humanizer",
   "repository": "https://github.com/Sunlitkoreakorea/korean-humanizer",

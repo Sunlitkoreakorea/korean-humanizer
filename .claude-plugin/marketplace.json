@@ -7,7 +7,7 @@
     {
       "name": "korean-humanizer",
       "source": "./",
-      "description": "AI가 쓴 티가 나는 한국어 글을 뜻은 그대로 두고 글쓴이 말투로 고치는 스킬.",
+      "description": "AI 티가 나는 글을 뜻은 유지한 채로 사람처럼 고쳐주는 Claude Code 스킬",
       "license": "MIT",
       "keywords": ["korean", "writing", "editing", "humanize", "ai-writing"]
     }
