@@ -49,8 +49,12 @@ LEXICON = os.path.join(HERE, "..", "references", "lexicon.json")
 LEX_GENRE = {"report": "report", "paper": "paper"}          # 나머지 글 종류는 general
 
 
+WEAK_SAME = 3        # 약한 낱말: 같은 낱말이 문서에 이만큼 나오면 알린다. 알리기만 하고 작업량은 바꾸지 않는다
+
+
 def load_lexicon(path=LEXICON):
-    """2층 어휘 목록 (im-not-ai lexicon, MIT). change = 바꿈 우선, conditional = 조건부."""
+    """2층 어휘 목록. change = 바꿈 우선, conditional = 조건부(두 번 이상), weak = 약함(같은 낱말 세 번 이상일 때 알리기만).
+    im-not-ai lexicon(MIT)에 2026-12-04 재대조에서 다른 세 도구와 im-not-ai 패턴 목록의 낱말을 더했다 (W- 번호)."""
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8") as f:
@@ -81,6 +85,13 @@ def lexical_hits(blocks, lexicon, genre="essay"):
         if hits:
             res[e["id"]] = hits
     return res
+
+
+def weak_flags(lex, lexicon):
+    """약한 낱말 가운데 알릴 것: 같은 낱말이 문서에 WEAK_SAME 번 이상 나온 것.
+    약한 낱말은 원본 도구 하나만 꼽은 것이라 한두 번은 알리지 않고, 알려도 작업량(route)을 바꾸지 않는다."""
+    weak = [e for e in lexicon if e["tier"] == "weak" and e["id"] in lex]
+    return [e for e in weak if len(lex[e["id"]]) >= WEAK_SAME]
 
 
 def load_user_rules():
@@ -220,6 +231,10 @@ def main(argv=None):
         print("  → 같은 대상을 매번 다른 말로 바꿔 부르지 말고 처음 쓴 낱말을 다시 쓴다. 끝맺음도 일부러 바꾸지 않는다.")
         print("    '같은 끝맺음 반복'을 고치라는 항목이 함께 나와도, 이 글에서는 세 번 넘게 연달아 나올 때만 고친다.")
 
+    if M.get("speech_mix_paras"):
+        print("\n[말의 높낮이가 섞인 문단]  " + ", ".join("%s행(%s)" % (d["line"], ", ".join(d["levels"])) for d in M["speech_mix_detail"]))
+        print("  → 글 전체에서 가장 많이 쓴 말투 하나로 맞춘다. 따옴표 안의 말은 둔다. 일부러 섞지 않는다 (N:E-7, T:dot-09A-02).")
+
     counts = count_patterns(blocks, catalog, a.genre)
     by = {"고침": [], "몰림": [], "서식": [], "질문": [], "참고": []}
     for p in catalog:
@@ -266,9 +281,10 @@ def main(argv=None):
     g = LEX_GENRE.get(a.genre, "general")
     lex_change = [e for e in lexicon if e["id"] in lex and e["tier"] == "change"]
     lex_cond = [e for e in lexicon if e["id"] in lex and e["tier"] == "conditional" and len(lex[e["id"]]) >= 2]
+    weak_same = weak_flags(lex, lexicon)
     print("\n" + "=" * 60)
-    print("2층 어휘  (im-not-ai 어휘 목록 %d개 중 걸린 것. 일괄로 바꾸지 말고 '둘 때'에 해당하면 둔다)" % len(lexicon))
-    if not lex_change and not lex_cond:
+    print("2층 어휘  (어휘 목록 %d개 중 걸린 것. 일괄로 바꾸지 말고 '둘 때'에 해당하면 둔다)" % len(lexicon))
+    if not lex_change and not lex_cond and not weak_same:
         print("  걸린 것 없음")
     for e in lex_change:
         print("  [바꿈 우선] %s: %d회" % (e["headword"], len(lex[e["id"]])))
@@ -280,6 +296,11 @@ def main(argv=None):
             print("     %s행: …%s…" % (h["line"], " ".join(h["text"].split())))
     if lex_cond:
         print("  [조건부, 두 번 이상] " + ", ".join("%s %d회" % (e["headword"], len(lex[e["id"]])) for e in lex_cond))
+    if weak_same:
+        print("  [약함, 같은 낱말 %d번 이상] " % WEAK_SAME + ", ".join("%s %d회" % (e["headword"], len(lex[e["id"]])) for e in weak_same))
+    if weak_same:
+        print("     약한 낱말은 한 도구만 꼽은 것이라 하나씩은 고치지 않는다. 세 번 넘게 쓴 것만 '둘 때'에 해당하는지 보고 줄인다.")
+        print("     약한 낱말은 작업량 판단에 넣지 않는다.")
 
     user = load_user_rules()
     user_hits = []
@@ -323,7 +344,8 @@ def main(argv=None):
             print("  %s행: 추상 표현 %d개, 숫자나 고유명사나 인용 없음: %s…" % (c["line"], c["abstract"], c["text"]))
         print("  → 이 문단에서 실제로 무슨 일이 있었는지 글쓴이에게 묻는다.")
 
-    hint = route(len(by["고침"]), len(by["몰림"]) + len(lex_change), len(flags), len({h["name"] for h in user_hits}))
+    hint = route(len(by["고침"]), len(by["몰림"]) + len(lex_change), len(flags),
+                 len({h["name"] for h in user_hits}))
     print("\n" + "=" * 60)
     print("권하는 작업량: " + hint)
     if a.json:
@@ -334,6 +356,7 @@ def main(argv=None):
                "user_rules": [{k: h[k] for k in ("id", "name", "line", "text")} for h in user_hits],
                "lexicon": [{"id": e["id"], "headword": e["headword"], "tier": e["tier"], "count": len(lex[e["id"]])}
                            for e in lexicon if e["id"] in lex],
+               "weak_flagged": [e["id"] for e in weak_same],
                "content_candidates": cands}
         with open(a.json, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, indent=2)

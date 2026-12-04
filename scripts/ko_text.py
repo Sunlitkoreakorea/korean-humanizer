@@ -183,6 +183,10 @@ def classify_ending(sentence):
         level = "해요체"
     elif re.search(r"(다|는가|ㄴ가|냐|자|라)$", tail):
         level = "한다체"
+    elif re.search(r"[가-힣](오|소)$", tail):
+        level = "하오체"
+    elif re.search(r"[가-힣](어|아|여|야|지|줘|봐|해|돼|와|워|니|래|걸|군|구나|네|게)$", tail):
+        level = "해체"
     elif re.search(r"(음|함|임|됨|것|기)$", tail):
         level = "개조식"
     else:

@@ -1,7 +1,7 @@
 {
   "name": "korean-humanizer",
   "description": "AI 티가 나는 글을 뜻은 유지한 채로 사람처럼 고쳐주는 Claude Code 스킬",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "author": { "name": "Sunlitkoreakorea", "url": "https://github.com/Sunlitkoreakorea" },
   "homepage": "https://github.com/Sunlitkoreakorea/korean-humanizer",
   "repository": "https://github.com/Sunlitkoreakorea/korean-humanizer",

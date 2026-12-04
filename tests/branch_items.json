@@ -1,0 +1,10419 @@
+{
+ "meta": {
+  "made": "2026-12-04",
+  "note": "원본 정규식을 갈래로 나누는 일회용 스크립트로 만들었다(저장소에는 없음). 시험이 caught 갈래의 예문을 다시 넣어 본다",
+  "counts": {
+   "caught": 846,
+   "metric": 27,
+   "caught-context": 22,
+   "excluded-item": 3,
+   "excluded": 6,
+   "guard": 28,
+   "infra": 13,
+   "rule": 1
+  }
+ },
+ "rows": [
+  {
+   "kind": "hint",
+   "key": "N:A-1",
+   "branch": "에 대해",
+   "sample": "에 대해",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-1",
+   "branch": "에 대해서",
+   "sample": "에 대해서",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-1",
+   "branch": "에 대하여",
+   "sample": "에 대하여",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-1",
+   "branch": "에 대한",
+   "sample": "에 대한",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-2",
+   "branch": "를 통해",
+   "sample": "를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-2",
+   "branch": "을 통해",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-2",
+   "branch": "를 통하여",
+   "sample": "를 통하여",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-2",
+   "branch": "을 통하여",
+   "sample": "을 통하여",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-3",
+   "branch": "에 있어",
+   "sample": "에 있어",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-3",
+   "branch": "에 있어서",
+   "sample": "에 있어서",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-4",
+   "branch": "라는 점에서",
+   "sample": "라는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-4",
+   "branch": "다는 점에서",
+   "sample": "다는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-5",
+   "branch": "와 관련하여",
+   "sample": "와 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-5",
+   "branch": "과 관련하여",
+   "sample": "과 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-5",
+   "branch": "와 관련된",
+   "sample": "와 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-5",
+   "branch": "과 관련된",
+   "sample": "과 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-6",
+   "branch": "에 기반하여",
+   "sample": "에 기반하여",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-6",
+   "branch": "에 기반해",
+   "sample": "에 기반해",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-6",
+   "branch": "을 바탕으로",
+   "sample": "을 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-6",
+   "branch": "를 바탕으로",
+   "sample": "를 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "가지고 있다",
+   "sample": "가지고 있다",
+   "verdict": "caught",
+   "hits": [
+    "A16",
+    "A27",
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "갖고 있다",
+   "sample": "갖고 있다",
+   "verdict": "caught",
+   "hits": [
+    "A27",
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "을 가지다",
+   "sample": "을 가지다",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "를 가지다",
+   "sample": "를 가지다",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "을 가졌",
+   "sample": "을 가졌",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "를 가졌",
+   "sample": "를 가졌",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "회의를 가지",
+   "sample": "회의를 가지",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-7",
+   "branch": "결정을 내리",
+   "sample": "결정을 내리",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "되어진다",
+   "sample": "되어진다",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "되어졌다",
+   "sample": "되어졌다",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "되어지는",
+   "sample": "되어지는",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "지게 된다",
+   "sample": "지게 된다",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "잊혀진",
+   "sample": "잊혀진",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "보여진다",
+   "sample": "보여진다",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "쓰여진",
+   "sample": "쓰여진",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "여진다",
+   "sample": "여진다",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "닫혀진",
+   "sample": "닫혀진",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "열려진",
+   "sample": "열려진",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "불려진",
+   "sample": "불려진",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-8",
+   "branch": "놓여진",
+   "sample": "놓여진",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-9",
+   "branch": "에 의해",
+   "sample": "에 의해",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-9",
+   "branch": "에 의하여",
+   "sample": "에 의하여",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-10",
+   "branch": "할 수 있다",
+   "sample": "할 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-10",
+   "branch": "수 있다",
+   "sample": "수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-10",
+   "branch": "수 있습니다",
+   "sample": "수 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "을 위해",
+   "sample": "을 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "를 위해",
+   "sample": "를 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "을 위한",
+   "sample": "을 위한",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "를 위한",
+   "sample": "를 위한",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "을 위하여",
+   "sample": "을 위하여",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-11",
+   "branch": "를 위하여",
+   "sample": "를 위하여",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "이루어지",
+   "sample": "이루어지",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "이루어졌",
+   "sample": "이루어졌",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "이루어진",
+   "sample": "이루어진",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "만들어지",
+   "sample": "만들어지",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "만들어졌",
+   "sample": "만들어졌",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-12",
+   "branch": "만들어진",
+   "sample": "만들어진",
+   "verdict": "caught",
+   "hits": [
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-14",
+   "branch": "문두 그리고",
+   "sample": "그리고",
+   "verdict": "caught",
+   "hits": [
+    "L:W-68"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "보여준다",
+   "sample": "보여준다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "보여줍니다",
+   "sample": "보여줍니다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "제공한다",
+   "sample": "제공한다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "제공합니다",
+   "sample": "제공합니다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "가져온다",
+   "sample": "가져온다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "가져왔다",
+   "sample": "가져왔다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "시사한다",
+   "sample": "시사한다",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-15",
+   "branch": "드러낸다",
+   "sample": "드러낸다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "그는",
+   "sample": "그는",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "그녀는",
+   "sample": "그녀는",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "그것은",
+   "sample": "그것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "그들은",
+   "sample": "그들은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "이것은",
+   "sample": "이것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-16",
+   "branch": "이는",
+   "sample": "이는",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "데이터들",
+   "sample": "데이터들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "정보들",
+   "sample": "정보들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "결과들",
+   "sample": "결과들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "연구들",
+   "sample": "연구들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "방법들",
+   "sample": "방법들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "문제들",
+   "sample": "문제들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "시스템들",
+   "sample": "시스템들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "기술들",
+   "sample": "기술들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "사례들",
+   "sample": "사례들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-17",
+   "branch": "요소들",
+   "sample": "요소들",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "에서의",
+   "sample": "에서의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "에로의",
+   "sample": "에로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "으로의",
+   "sample": "으로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "에의",
+   "sample": "에의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "으로부터의",
+   "sample": "으로부터의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-19",
+   "branch": "로부터의",
+   "sample": "로부터의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-20",
+   "branch": "되고 있다",
+   "sample": "되고 있다",
+   "verdict": "caught",
+   "hits": [
+    "A16",
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-20",
+   "branch": "지고 있다",
+   "sample": "지고 있다",
+   "verdict": "caught",
+   "hits": [
+    "A16",
+    "A17",
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-20",
+   "branch": "되고 있으며",
+   "sample": "되고 있으며",
+   "verdict": "caught",
+   "hits": [
+    "A16"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-20",
+   "branch": "지고 있으며",
+   "sample": "지고 있으며",
+   "verdict": "caught",
+   "hits": [
+    "A16",
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-20",
+   "branch": "되고 있는",
+   "sample": "되고 있는",
+   "verdict": "caught",
+   "hits": [
+    "A16"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-21",
+   "branch": "단순한",
+   "sample": "단순한",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-21",
+   "branch": "를 넘어",
+   "sample": "를 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-21",
+   "branch": "을 넘어",
+   "sample": "을 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "은 명확하다",
+   "sample": "은 명확하다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "는 명확하다",
+   "sample": "는 명확하다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "은 분명하다",
+   "sample": "은 분명하다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "는 분명하다",
+   "sample": "는 분명하다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "명확합니다",
+   "sample": "명확합니다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "분명합니다",
+   "sample": "분명합니다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-22",
+   "branch": "분명해 보인다",
+   "sample": "분명해 보인다",
+   "verdict": "caught",
+   "hits": [
+    "A19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "발판을 마련",
+   "sample": "발판을 마련",
+   "verdict": "caught",
+   "hits": [
+    "D10",
+    "L:W-46"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "토대를 마련",
+   "sample": "토대를 마련",
+   "verdict": "caught",
+   "hits": [
+    "D10",
+    "L:W-46"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "초석을 놓",
+   "sample": "초석을 놓",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "주춧돌을 놓",
+   "sample": "주춧돌을 놓",
+   "verdict": "caught",
+   "hits": [
+    "D10",
+    "L:W-10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "교두보를 마련",
+   "sample": "교두보를 마련",
+   "verdict": "caught",
+   "hits": [
+    "D11",
+    "L:W-46"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "토대를 다지",
+   "sample": "토대를 다지",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "지평을 열",
+   "sample": "지평을 열",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-23",
+   "branch": "활로를 열",
+   "sample": "활로를 열",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-24",
+   "branch": "더 이상",
+   "sample": "더 이상",
+   "verdict": "caught",
+   "hits": [
+    "L:W-69"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:A-24",
+   "branch": "더이상",
+   "sample": "더이상",
+   "verdict": "caught",
+   "hits": [
+    "L:W-69"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-1",
+   "branch": "한글 낱말 바로 뒤의 (영문) 괄호",
+   "sample": "인공지능(Artificial Intelligence)이 바뀌었다.",
+   "verdict": "caught",
+   "hits": [
+    "B01",
+    "J06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-2",
+   "branch": "seamless",
+   "sample": "seamless",
+   "verdict": "caught",
+   "hits": [
+    "B02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-2",
+   "branch": "robust",
+   "sample": "robust",
+   "verdict": "caught",
+   "hits": [
+    "B02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-2",
+   "branch": "leverage",
+   "sample": "leverage",
+   "verdict": "caught",
+   "hits": [
+    "B02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-2",
+   "branch": "scalable",
+   "sample": "scalable",
+   "verdict": "caught",
+   "hits": [
+    "B02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-2",
+   "branch": "holistic",
+   "sample": "holistic",
+   "verdict": "caught",
+   "hits": [
+    "B02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-3",
+   "branch": "따옴표 안의 영어 문장",
+   "sample": "그는 \"This is a game changer for us\"라고 말했다.",
+   "verdict": "caught",
+   "hits": [
+    "A13",
+    "B03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-4",
+   "branch": "라고 알려진",
+   "sample": "라고 알려진",
+   "verdict": "caught",
+   "hits": [
+    "A28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-4",
+   "branch": "로 알려진",
+   "sample": "로 알려진",
+   "verdict": "caught",
+   "hits": [
+    "A28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-4",
+   "branch": "로 일컬어지는",
+   "sample": "로 일컬어지는",
+   "verdict": "caught",
+   "hits": [
+    "A22",
+    "A28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:B-4",
+   "branch": "으로 일컬어지는",
+   "sample": "으로 일컬어지는",
+   "verdict": "caught",
+   "hits": [
+    "A22",
+    "A28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-1",
+   "branch": "첫째",
+   "sample": "첫째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-1",
+   "branch": "둘째",
+   "sample": "둘째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-1",
+   "branch": "셋째",
+   "sample": "셋째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-1",
+   "branch": "첫 번째",
+   "sample": "첫 번째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-1",
+   "branch": "두 번째",
+   "sample": "두 번째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-2",
+   "branch": "줄머리 - ",
+   "sample": "- 사과를 샀다\n- 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-2",
+   "branch": "줄머리 * ",
+   "sample": "* 사과를 샀다\n* 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-2",
+   "branch": "줄머리 •",
+   "sample": "• 사과를 샀다\n• 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-3",
+   "branch": "도입",
+   "sample": "## 도입",
+   "verdict": "caught-context",
+   "hits": [
+    "J08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-3",
+   "branch": "서론",
+   "sample": "## 서론",
+   "verdict": "caught-context",
+   "hits": [
+    "J08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-3",
+   "branch": "본론",
+   "sample": "## 본론",
+   "verdict": "caught-context",
+   "hits": [
+    "J08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-3",
+   "branch": "결론",
+   "sample": "## 결론",
+   "verdict": "caught-context",
+   "hits": [
+    "J08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-5",
+   "branch": "이모지 문자(U+1F300~U+1FAFF, U+2600~U+27BF)",
+   "sample": "🚀 출시를 앞두고 있다.",
+   "verdict": "caught",
+   "hits": [
+    "E01",
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-6",
+   "branch": "이 섹션에서는",
+   "sample": "이 섹션에서는",
+   "verdict": "caught",
+   "hits": [
+    "C07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-6",
+   "branch": "를 다룬다",
+   "sample": "를 다룬다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-71"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-6",
+   "branch": "을 다룬다",
+   "sample": "을 다룬다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-71"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "문단 첫머리 먼저",
+   "sample": "먼저",
+   "verdict": "caught",
+   "hits": [
+    "C15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "반면",
+   "sample": "반면",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "L02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "결국",
+   "sample": "결국",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "L02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "첫째",
+   "sample": "첫째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "둘째",
+   "sample": "둘째",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-7",
+   "branch": "마지막으로",
+   "sample": "마지막으로",
+   "verdict": "caught",
+   "hits": [
+    "L:W-64"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "가 아니라",
+   "sample": "가 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "이 아니라",
+   "sample": "이 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "것이 아니라",
+   "sample": "것이 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C01",
+    "L01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "것은 아니다",
+   "sample": "것은 아니다",
+   "verdict": "caught",
+   "hits": [
+    "L01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "라기보다",
+   "sample": "라기보다",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "이기보다",
+   "sample": "이기보다",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "이기 이전에",
+   "sample": "이기 이전에",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-8",
+   "branch": "인가,",
+   "sample": "인가,",
+   "verdict": "caught",
+   "hits": [
+    "C06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-9",
+   "branch": "1)",
+   "sample": "1) 계획을 세운다 2) 실행한다 3) 평가한다",
+   "verdict": "caught-context",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-9",
+   "branch": "2)",
+   "sample": "1) 계획을 세운다 2) 실행한다 3) 평가한다",
+   "verdict": "caught-context",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-9",
+   "branch": "3)",
+   "sample": "1) 계획을 세운다 2) 실행한다 3) 평가한다",
+   "verdict": "caught-context",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-10",
+   "branch": "헤딩 줄 안의 콜론(:)",
+   "sample": "## 배경: 왜 이 연구인가",
+   "verdict": "caught",
+   "hits": [
+    "J07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "고,",
+   "sample": "고,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "며,",
+   "sample": "며,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "지만,",
+   "sample": "지만,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "면서,",
+   "sample": "면서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "는데,",
+   "sample": "는데,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "아서,",
+   "sample": "아서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "어서,",
+   "sample": "어서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "여서,",
+   "sample": "여서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "해서,",
+   "sample": "해서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-11",
+   "branch": "져서,",
+   "sample": "져서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-12",
+   "branch": ", (문장별 쉼표 유무를 집계)",
+   "sample": ",",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (comma_sentence_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "결론적으로",
+   "sample": "결론적으로",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "요약하면",
+   "sample": "요약하면",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "종합하면",
+   "sample": "종합하면",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "정리하자면",
+   "sample": "정리하자면",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "이를 통해",
+   "sample": "이를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "H02",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "그러므로",
+   "sample": "그러므로",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "라고 할 수 있다",
+   "sample": "라고 할 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "D12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "라고 볼 수 있다",
+   "sample": "라고 볼 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "D12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "라 하겠다",
+   "sample": "라 하겠다",
+   "verdict": "caught",
+   "hits": [
+    "D12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "라 할 것이다",
+   "sample": "라 할 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-1",
+   "branch": "에 다름 아니다",
+   "sample": "에 다름 아니다",
+   "verdict": "caught",
+   "hits": [
+    "A22"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "매우 중요하다",
+   "sample": "매우 중요하다",
+   "verdict": "caught",
+   "hits": [
+    "F01",
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "반드시 기억해야 한다",
+   "sample": "반드시 기억해야 한다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "시사하는 바가 크다",
+   "sample": "시사하는 바가 크다",
+   "verdict": "caught",
+   "hits": [
+    "D02",
+    "F08",
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "주목할 만하다",
+   "sample": "주목할 만하다",
+   "verdict": "caught",
+   "hits": [
+    "D02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "간과할 수 없다",
+   "sample": "간과할 수 없다",
+   "verdict": "caught",
+   "hits": [
+    "D02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "무시할 수 없다",
+   "sample": "무시할 수 없다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-34"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "지평을 연다",
+   "sample": "지평을 연다",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "방점을 찍는다",
+   "sample": "방점을 찍는다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-37"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "의미가 적지 않다",
+   "sample": "의미가 적지 않다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-35"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-2",
+   "branch": "의미심장하다",
+   "sample": "의미심장하다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-36"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-3",
+   "branch": "크게 세 가지로 나눌 수 있다",
+   "sample": "크게 세 가지로 나눌 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "D05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-3",
+   "branch": "다음과 같은 특징을 가진다",
+   "sample": "다음과 같은 특징을 가진다",
+   "verdict": "caught",
+   "hits": [
+    "A03",
+    "D05",
+    "L:W-70"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-3",
+   "branch": "다음과 같이 요약할 수 있다",
+   "sample": "다음과 같이 요약할 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "D05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-3",
+   "branch": "다음과 같은",
+   "sample": "다음과 같은",
+   "verdict": "caught",
+   "hits": [
+    "L:W-70"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "혁신적인",
+   "sample": "혁신적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "획기적인",
+   "sample": "획기적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "전례 없는",
+   "sample": "전례 없는",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "압도적",
+   "sample": "압도적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "막강한",
+   "sample": "막강한",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "폭발적",
+   "sample": "폭발적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "파격적",
+   "sample": "파격적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "대대적",
+   "sample": "대대적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "가능성을 열어준다",
+   "sample": "가능성을 열어준다",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "새로운 장을 열",
+   "sample": "새로운 장을 열",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-4",
+   "branch": "시대가 도래",
+   "sample": "시대가 도래",
+   "verdict": "caught",
+   "hits": [
+    "L:W-16"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-6",
+   "branch": "할 때입니다",
+   "sample": "할 때입니다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-6",
+   "branch": "할 때다",
+   "sample": "할 때다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-6",
+   "branch": "시점입니다",
+   "sample": "시점입니다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-6",
+   "branch": "시점이다",
+   "sample": "시점이다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-6",
+   "branch": "할 순간입니다",
+   "sample": "할 순간입니다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-7",
+   "branch": "에서 ~(으)로",
+   "sample": "에서 ~로",
+   "verdict": "caught",
+   "hits": [
+    "D25"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-7",
+   "branch": "을 넘어",
+   "sample": "을 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-7",
+   "branch": "를 넘어",
+   "sample": "를 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "필요한 것은",
+   "sample": "필요한 것은",
+   "verdict": "caught",
+   "hits": [
+    "D17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "중요한 것은",
+   "sample": "중요한 것은",
+   "verdict": "caught",
+   "hits": [
+    "D17",
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "문제는",
+   "sample": "문제는",
+   "verdict": "caught",
+   "hits": [
+    "D17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "핵심은",
+   "sample": "핵심은",
+   "verdict": "caught",
+   "hits": [
+    "D17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "관건은",
+   "sample": "관건은",
+   "verdict": "caught",
+   "hits": [
+    "D17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "답은",
+   "sample": "답은",
+   "verdict": "caught",
+   "hits": [
+    "D17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "는 점이다",
+   "sample": "는 점이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-8",
+   "branch": "데 있다",
+   "sample": "데 있다",
+   "verdict": "caught",
+   "hits": [
+    "I01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-9",
+   "branch": "로 이어진다",
+   "sample": "로 이어진다",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-9",
+   "branch": "으로 이어진다",
+   "sample": "으로 이어진다",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-9",
+   "branch": "에 직결된다",
+   "sample": "에 직결된다",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-9",
+   "branch": "결국",
+   "sample": "결국",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "L02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-10",
+   "branch": "이유다.",
+   "sample": "이유다.",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-10",
+   "branch": "이유이다.",
+   "sample": "이유이다.",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-10",
+   "branch": "이유입니다.",
+   "sample": "이유입니다.",
+   "verdict": "caught",
+   "hits": [
+    "D18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-11",
+   "branch": "문두 향후",
+   "sample": "향후",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-11",
+   "branch": "문두 앞으로",
+   "sample": "앞으로",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-11",
+   "branch": "문두 앞으로는",
+   "sample": "앞으로는",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-11",
+   "branch": "문두 중장기적으로",
+   "sample": "중장기적으로",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-11",
+   "branch": "문두 장기적으로는",
+   "sample": "장기적으로는",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-12",
+   "branch": "과제도 남아 있다",
+   "sample": "과제도 남아 있다",
+   "verdict": "caught",
+   "hits": [
+    "D13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-12",
+   "branch": "과제도 남았다",
+   "sample": "과제도 남았다",
+   "verdict": "caught",
+   "hits": [
+    "D13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-12",
+   "branch": "한계도 분명하다",
+   "sample": "한계도 분명하다",
+   "verdict": "caught",
+   "hits": [
+    "D13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-12",
+   "branch": "아쉬운 점도 있다",
+   "sample": "아쉬운 점도 있다",
+   "verdict": "caught",
+   "hits": [
+    "D13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-13",
+   "branch": "어쩌면",
+   "sample": "어쩌면",
+   "verdict": "caught",
+   "hits": [
+    "D15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-13",
+   "branch": "비로소",
+   "sample": "비로소",
+   "verdict": "caught",
+   "hits": [
+    "D15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-13",
+   "branch": "천천히",
+   "sample": "천천히",
+   "verdict": "caught",
+   "hits": [
+    "D15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "잠식",
+   "sample": "잠식",
+   "verdict": "caught",
+   "hits": [
+    "L:W-01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "청사진",
+   "sample": "청사진",
+   "verdict": "caught",
+   "hits": [
+    "D11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "적신호",
+   "sample": "적신호",
+   "verdict": "caught",
+   "hits": [
+    "L:W-02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "경고등",
+   "sample": "경고등",
+   "verdict": "caught",
+   "hits": [
+    "L:W-03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "신호탄",
+   "sample": "신호탄",
+   "verdict": "caught",
+   "hits": [
+    "L:W-04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "움켜쥐",
+   "sample": "움켜쥐",
+   "verdict": "caught",
+   "hits": [
+    "L:W-05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "뿌리내리",
+   "sample": "뿌리내리",
+   "verdict": "caught",
+   "hits": [
+    "L:W-06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "짓누르",
+   "sample": "짓누르",
+   "verdict": "caught",
+   "hits": [
+    "L:W-07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "청구서",
+   "sample": "청구서",
+   "verdict": "caught",
+   "hits": [
+    "L:W-08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "과실",
+   "sample": "과실",
+   "verdict": "caught",
+   "hits": [
+    "L:W-72"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "주춧돌",
+   "sample": "주춧돌",
+   "verdict": "caught",
+   "hits": [
+    "L:W-10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "서늘하다",
+   "sample": "서늘하다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "묵직하다",
+   "sample": "묵직하다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:D-14",
+   "branch": "섬뜩하다",
+   "sample": "섬뜩하다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-2",
+   "branch": "고 있다",
+   "sample": "고 있다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-2",
+   "branch": "한다.",
+   "sample": "한다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (ending_max_run)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-2",
+   "branch": "이다.",
+   "sample": "이다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (ending_max_run)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-2",
+   "branch": "된다.",
+   "sample": "된다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (ending_max_run)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "습니다.",
+   "sample": "습니다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "니다.",
+   "sample": "니다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "해요.",
+   "sample": "해요.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "한다.",
+   "sample": "한다.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "하네.",
+   "sample": "하네.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:E-7",
+   "branch": "하오.",
+   "sample": "하오.",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (speech_mix_paras)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-1",
+   "branch": "매우",
+   "sample": "매우",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-1",
+   "branch": "정말",
+   "sample": "정말",
+   "verdict": "caught",
+   "hits": [
+    "L:W-43"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-1",
+   "branch": "진짜로",
+   "sample": "진짜로",
+   "verdict": "caught",
+   "hits": [
+    "L:W-44"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-1",
+   "branch": "대단히",
+   "sample": "대단히",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-1",
+   "branch": "극히",
+   "sample": "극히",
+   "verdict": "caught",
+   "hits": [
+    "L:W-45"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-3",
+   "branch": "역할과 기능",
+   "sample": "역할과 기능",
+   "verdict": "caught",
+   "hits": [
+    "F04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-3",
+   "branch": "의미와 가치",
+   "sample": "의미와 가치",
+   "verdict": "caught",
+   "hits": [
+    "F04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-4",
+   "branch": "적 측면",
+   "sample": "적 측면",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-4",
+   "branch": "적 관점",
+   "sample": "적 관점",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-4",
+   "branch": "어절 끝 성",
+   "sample": "가능성",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (nominal_suffix_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-4",
+   "branch": "어절 끝 적",
+   "sample": "효율적",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-4",
+   "branch": "어절 끝 화",
+   "sample": "자동화",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (nominal_suffix_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-5",
+   "branch": "적 (바로 뒤에 명사)",
+   "sample": "경제적 효과가 컸다.",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "확대",
+   "sample": "확대",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "강화",
+   "sample": "강화",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "개선",
+   "sample": "개선",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "확보",
+   "sample": "확보",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "마련",
+   "sample": "마련",
+   "verdict": "caught",
+   "hits": [
+    "L:W-46"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "집중",
+   "sample": "집중",
+   "verdict": "caught",
+   "hits": [
+    "L:W-49"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "유지",
+   "sample": "유지",
+   "verdict": "caught",
+   "hits": [
+    "L:W-48"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "구축",
+   "sample": "구축",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "지원",
+   "sample": "지원",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "설계",
+   "sample": "설계",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "재설계",
+   "sample": "재설계",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "구조",
+   "sample": "구조",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:F-7",
+   "branch": "기준",
+   "sample": "기준",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-1",
+   "branch": "것으로 보인다",
+   "sample": "것으로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-1",
+   "branch": "로 보인다",
+   "sample": "로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-1",
+   "branch": "로 판단된다",
+   "sample": "로 판단된다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-1",
+   "branch": "라고 여겨진다",
+   "sample": "라고 여겨진다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-1",
+   "branch": "인 듯하다",
+   "sample": "인 듯하다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-2",
+   "branch": "가능성이 있을 수 있다",
+   "sample": "가능성이 있을 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "F07",
+    "G02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-2",
+   "branch": "보여질 수 있다",
+   "sample": "보여질 수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "G02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-2",
+   "branch": "수 있을 것으로 보인다",
+   "sample": "수 있을 것으로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "A10",
+    "G01",
+    "G02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-3",
+   "branch": "양쪽 모두",
+   "sample": "양쪽 모두",
+   "verdict": "caught",
+   "hits": [
+    "L:W-52"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-3",
+   "branch": "두 가지 모두",
+   "sample": "두 가지 모두",
+   "verdict": "caught",
+   "hits": [
+    "L:W-52"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-3",
+   "branch": "장점도 있지만",
+   "sample": "장점도 있지만",
+   "verdict": "caught",
+   "hits": [
+    "G03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-3",
+   "branch": "신중하게",
+   "sample": "신중하게",
+   "verdict": "caught",
+   "hits": [
+    "L:W-53"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:G-3",
+   "branch": "균형",
+   "sample": "균형",
+   "verdict": "caught",
+   "hits": [
+    "L:W-54"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 또한",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 나아가",
+   "sample": "나아가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 아울러",
+   "sample": "아울러",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 게다가",
+   "sample": "게다가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-1",
+   "branch": "문두 더욱이",
+   "sample": "더욱이",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-2",
+   "branch": "하지만",
+   "sample": "하지만",
+   "verdict": "caught",
+   "hits": [
+    "L:W-67"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-2",
+   "branch": "그러나",
+   "sample": "그러나",
+   "verdict": "caught",
+   "hits": [
+    "L:W-66"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-3",
+   "branch": "이는",
+   "sample": "이는",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-3",
+   "branch": "이 점에서",
+   "sample": "이 점에서",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-3",
+   "branch": "이 관점에서 보면",
+   "sample": "이 관점에서 보면",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-3",
+   "branch": "이 말은",
+   "sample": "이 말은",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:H-4",
+   "branch": "즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-1",
+   "branch": "것이다.",
+   "sample": "것이다.",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-1",
+   "branch": "것입니다.",
+   "sample": "것입니다.",
+   "verdict": "caught",
+   "hits": [
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-2",
+   "branch": "주목할 점은",
+   "sample": "주목할 점은",
+   "verdict": "caught",
+   "hits": [
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-2",
+   "branch": "나아갈 바는",
+   "sample": "나아갈 바는",
+   "verdict": "caught",
+   "hits": [
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-2",
+   "branch": "할 수가 있다",
+   "sample": "할 수가 있다",
+   "verdict": "caught",
+   "hits": [
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-2",
+   "branch": "하는 데에",
+   "sample": "하는 데에",
+   "verdict": "caught",
+   "hits": [
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-2",
+   "branch": "는 점에 있다",
+   "sample": "는 점에 있다",
+   "verdict": "caught",
+   "hits": [
+    "I01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "다는 것이다",
+   "sample": "다는 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I02",
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "라는 것이다",
+   "sample": "라는 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I02",
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "다는 뜻이다",
+   "sample": "다는 뜻이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "라는 뜻이다",
+   "sample": "라는 뜻이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "다는 점이다",
+   "sample": "다는 점이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-3",
+   "branch": "인 셈이다",
+   "sample": "인 셈이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-4",
+   "branch": "해야 한다",
+   "sample": "해야 한다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-4",
+   "branch": "해야 합니다",
+   "sample": "해야 합니다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-4",
+   "branch": "할 필요가 있다",
+   "sample": "할 필요가 있다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-4",
+   "branch": "요구된다",
+   "sample": "요구된다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-5",
+   "branch": "이 필요하다",
+   "sample": "이 필요하다",
+   "verdict": "caught",
+   "hits": [
+    "I05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-5",
+   "branch": "가 필요하다",
+   "sample": "가 필요하다",
+   "verdict": "caught",
+   "hits": [
+    "I05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-6",
+   "branch": "능력",
+   "sample": "능력",
+   "verdict": "caught",
+   "hits": [
+    "I06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-7",
+   "branch": "다는 분석이다",
+   "sample": "다는 분석이다",
+   "verdict": "caught",
+   "hits": [
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-7",
+   "branch": "다는 평가다",
+   "sample": "다는 평가다",
+   "verdict": "caught",
+   "hits": [
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:I-7",
+   "branch": "다는 관측이다",
+   "sample": "다는 관측이다",
+   "verdict": "caught",
+   "hits": [
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-1",
+   "branch": "**",
+   "sample": "**핵심**은 속도다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-2",
+   "branch": "'",
+   "sample": "'혁신'이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-2",
+   "branch": "\"",
+   "sample": "\"혁신\"이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-2",
+   "branch": "‘",
+   "sample": "‘혁신’이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-2",
+   "branch": "“",
+   "sample": "“혁신”이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-3",
+   "branch": "—",
+   "sample": "—",
+   "verdict": "caught",
+   "hits": [
+    "J03",
+    "U-dash"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-4",
+   "branch": "(이는",
+   "sample": "(이는 연구진의 추정이다)",
+   "verdict": "caught",
+   "hits": [
+    "J06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:J-4",
+   "branch": "괄호 안의 부연 문장",
+   "sample": "그 수치는 높았다(이는 지난해보다 두 배 많은 수준이다).",
+   "verdict": "caught",
+   "hits": [
+    "J06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:DS-2",
+   "branch": "한 전문가는",
+   "sample": "한 전문가는",
+   "verdict": "caught",
+   "hits": [
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:DS-2",
+   "branch": "연구원 A 씨",
+   "sample": "연구원 A 씨",
+   "verdict": "caught",
+   "hits": [
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:DS-4",
+   "branch": "솔직히 말하면",
+   "sample": "솔직히 말하면",
+   "verdict": "caught",
+   "hits": [
+    "M:self_voice_100"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:DS-4",
+   "branch": "모르겠지만",
+   "sample": "모르겠지만",
+   "verdict": "caught",
+   "hits": [
+    "M:self_voice_100"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:DS-4",
+   "branch": "내가 보기에",
+   "sample": "내가 보기에",
+   "verdict": "caught",
+   "hits": [
+    "A21",
+    "M:self_voice_100"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-14",
+   "branch": "단순히",
+   "sample": "단순히",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-14",
+   "branch": "가 아니다.",
+   "sample": "가 아니다.",
+   "verdict": "caught",
+   "hits": [
+    "C13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "N:C-14",
+   "branch": "이 아니다.",
+   "sample": "이 아니다.",
+   "verdict": "caught",
+   "hits": [
+    "C13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:1",
+   "branch": ",",
+   "sample": ",",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (comma_sentence_pct, commas_per_100_eojeol)"
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "고,",
+   "sample": "고,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "며,",
+   "sample": "며,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "지만,",
+   "sample": "지만,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "면서,",
+   "sample": "면서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "아서,",
+   "sample": "아서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "어서,",
+   "sample": "어서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "는데,",
+   "sample": "는데,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:3",
+   "branch": "ㄴ데,",
+   "sample": "인데,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:4",
+   "branch": ", 그리고",
+   "sample": ", 그리고",
+   "verdict": "caught",
+   "hits": [
+    "C12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:4",
+   "branch": ", 하지만",
+   "sample": ", 하지만",
+   "verdict": "caught",
+   "hits": [
+    "C12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:4",
+   "branch": ", 그러나",
+   "sample": ", 그러나",
+   "verdict": "caught",
+   "hits": [
+    "C12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:4",
+   "branch": ", 따라서",
+   "sample": ", 따라서",
+   "verdict": "caught",
+   "hits": [
+    "C12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:6",
+   "branch": "—",
+   "sample": "—",
+   "verdict": "caught",
+   "hits": [
+    "J03",
+    "U-dash"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:7",
+   "branch": "다음과 같습니다:",
+   "sample": "다음과 같습니다:",
+   "verdict": "caught",
+   "hits": [
+    "C08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:7",
+   "branch": "방법:",
+   "sample": "방법:",
+   "verdict": "caught",
+   "hits": [
+    "J09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:7",
+   "branch": "특징:",
+   "sample": "특징:",
+   "verdict": "caught",
+   "hits": [
+    "J09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:7",
+   "branch": "단계:",
+   "sample": "단계:",
+   "verdict": "caught",
+   "hits": [
+    "J09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:10",
+   "branch": "[0-9] 명",
+   "sample": "1 명",
+   "verdict": "caught",
+   "hits": [
+    "J11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:10",
+   "branch": "[0-9] 개",
+   "sample": "1 개",
+   "verdict": "caught",
+   "hits": [
+    "J11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:10",
+   "branch": "[0-9] 시",
+   "sample": "1 시",
+   "verdict": "caught",
+   "hits": [
+    "J11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "중요하다",
+   "sample": "중요하다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "핵심적",
+   "sample": "핵심적",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "효과적",
+   "sample": "효과적",
+   "verdict": "caught",
+   "hits": [
+    "F07",
+    "L:W-33"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "지속가능한",
+   "sample": "지속가능한",
+   "verdict": "caught",
+   "hits": [
+    "L:W-31"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "혁신적",
+   "sample": "혁신적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "다양한",
+   "sample": "다양한",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:14",
+   "branch": "필수적",
+   "sample": "필수적",
+   "verdict": "caught",
+   "hits": [
+    "F07",
+    "L:W-20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:15",
+   "branch": "진행하",
+   "sample": "진행하",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:15",
+   "branch": "실시하",
+   "sample": "실시하",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:15",
+   "branch": "수행하",
+   "sample": "수행하",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:16",
+   "branch": "의 중심에",
+   "sample": "의 중심에",
+   "verdict": "caught",
+   "hits": [
+    "A30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:16",
+   "branch": "를 통해",
+   "sample": "를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:16",
+   "branch": "을 통해",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:16",
+   "branch": "의 세계",
+   "sample": "의 세계",
+   "verdict": "caught",
+   "hits": [
+    "L:W-76"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:16",
+   "branch": "에서 Z까지",
+   "sample": "에서 Z까지",
+   "verdict": "caught",
+   "hits": [
+    "A30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:17",
+   "branch": "들이",
+   "sample": "들이",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:17",
+   "branch": "들을",
+   "sample": "들을",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:17",
+   "branch": "들은",
+   "sample": "들은",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:17",
+   "branch": "들에서",
+   "sample": "들에서",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:18",
+   "branch": "그것은",
+   "sample": "그것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:18",
+   "branch": "이것은",
+   "sample": "이것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:18",
+   "branch": "저것은",
+   "sample": "저것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:19",
+   "branch": "해당 ",
+   "sample": "해당 ",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:19",
+   "branch": "본 문서",
+   "sample": "본 문서",
+   "verdict": "caught",
+   "hits": [
+    "F09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:19",
+   "branch": "본 연구",
+   "sample": "본 연구",
+   "verdict": "caught",
+   "hits": [
+    "F09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:20",
+   "branch": "나는",
+   "sample": "나는",
+   "verdict": "caught",
+   "hits": [
+    "A21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:20",
+   "branch": "우리는",
+   "sample": "우리는",
+   "verdict": "caught",
+   "hits": [
+    "A21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:20",
+   "branch": "연구팀은",
+   "sample": "연구팀은",
+   "verdict": "caught",
+   "hits": [
+    "A21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "결론적으로",
+   "sample": "결론적으로",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "요약하면",
+   "sample": "요약하면",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "정리하면",
+   "sample": "정리하면",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "시사하는 바가 크",
+   "sample": "시사하는 바가 크",
+   "verdict": "caught",
+   "hits": [
+    "D02",
+    "F08",
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "주목할 만하",
+   "sample": "주목할 만하",
+   "verdict": "caught",
+   "hits": [
+    "D02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "본질적으로",
+   "sample": "본질적으로",
+   "verdict": "caught",
+   "hits": [
+    "D03",
+    "L:N-X-12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "핵심적으로",
+   "sample": "핵심적으로",
+   "verdict": "caught",
+   "hits": [
+    "D03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "할 때다",
+   "sample": "할 때다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "지금이야말로",
+   "sample": "지금이야말로",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "할 시점이다",
+   "sample": "할 시점이다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "라는 뜻이다",
+   "sample": "라는 뜻이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "다는 뜻이다",
+   "sample": "다는 뜻이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:37",
+   "branch": "인 셈이다",
+   "sample": "인 셈이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "혁신적",
+   "sample": "혁신적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "획기적",
+   "sample": "획기적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "압도적",
+   "sample": "압도적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "치명적",
+   "sample": "치명적",
+   "verdict": "caught",
+   "hits": [
+    "F07",
+    "L:W-28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "전례 없는",
+   "sample": "전례 없는",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "강력한",
+   "sample": "강력한",
+   "verdict": "caught",
+   "hits": [
+    "L:W-29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "파격적",
+   "sample": "파격적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "엄청난",
+   "sample": "엄청난",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:38",
+   "branch": "놀라운",
+   "sample": "놀라운",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 함의",
+   "sample": "적 함의",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07",
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 기반",
+   "sample": "적 기반",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 한계",
+   "sample": "적 한계",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 변화",
+   "sample": "적 변화",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 차이",
+   "sample": "적 차이",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 의미",
+   "sample": "적 의미",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:39",
+   "branch": "적 영향",
+   "sample": "적 영향",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:22",
+   "branch": "고, .+고, ",
+   "sample": "고, 해고, ",
+   "verdict": "caught",
+   "hits": [
+    "C05",
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:22",
+   "branch": "고, .+며, ",
+   "sample": "고, 해며, ",
+   "verdict": "caught",
+   "hits": [
+    "C05",
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:22",
+   "branch": ", .+, 그리고 ",
+   "sample": ", 해, 그리고 ",
+   "verdict": "caught",
+   "hits": [
+    "C12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "그러나",
+   "sample": "그러나",
+   "verdict": "caught",
+   "hits": [
+    "L:W-66"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "또한",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "게다가",
+   "sample": "게다가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "그리고",
+   "sample": "그리고",
+   "verdict": "caught",
+   "hits": [
+    "L:W-68"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:23",
+   "branch": "하지만",
+   "sample": "하지만",
+   "verdict": "caught",
+   "hits": [
+    "L:W-67"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:24",
+   "branch": "습니다.",
+   "sample": "습니다.",
+   "verdict": "excluded-item",
+   "hits": [],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:24",
+   "branch": "니다.",
+   "sample": "니다.",
+   "verdict": "excluded-item",
+   "hits": [],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:24",
+   "branch": "다.",
+   "sample": "다.",
+   "verdict": "excluded-item",
+   "hits": [],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:25",
+   "branch": "에 대해",
+   "sample": "에 대해",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:25",
+   "branch": "에 대해서",
+   "sample": "에 대해서",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:26",
+   "branch": "를 통해",
+   "sample": "를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:26",
+   "branch": "을 통해",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:26",
+   "branch": "통하여",
+   "sample": "통하여",
+   "verdict": "caught",
+   "hits": [
+    "A05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:27",
+   "branch": "에 있어서",
+   "sample": "에 있어서",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:27",
+   "branch": "에 있어",
+   "sample": "에 있어",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:28",
+   "branch": "와 관련하여",
+   "sample": "와 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:28",
+   "branch": "과 관련하여",
+   "sample": "과 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:28",
+   "branch": "와 관련된",
+   "sample": "와 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:28",
+   "branch": "과 관련된",
+   "sample": "과 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:29",
+   "branch": "에 기반하여",
+   "sample": "에 기반하여",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:29",
+   "branch": "에 기반해",
+   "sample": "에 기반해",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:29",
+   "branch": "에 기반한",
+   "sample": "에 기반한",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:29",
+   "branch": "를 바탕으로",
+   "sample": "를 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:29",
+   "branch": "을 바탕으로",
+   "sample": "을 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:30",
+   "branch": "가지고 있",
+   "sample": "가지고 있",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:31",
+   "branch": "되어지",
+   "sample": "되어지",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:31",
+   "branch": "되어진",
+   "sample": "되어진",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:31",
+   "branch": "되어집",
+   "sample": "되어집",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:32",
+   "branch": "에 의해",
+   "sample": "에 의해",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:32",
+   "branch": "에 의하여",
+   "sample": "에 의하여",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:32",
+   "branch": "에 의한",
+   "sample": "에 의한",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:33",
+   "branch": "수 있다",
+   "sample": "수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:33",
+   "branch": "수 있습니다",
+   "sample": "수 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:33",
+   "branch": "수 있고",
+   "sample": "수 있고",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:33",
+   "branch": "수 있을 것이",
+   "sample": "수 있을 것이",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:34",
+   "branch": "을 위해",
+   "sample": "을 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:34",
+   "branch": "를 위해",
+   "sample": "를 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:34",
+   "branch": "기 위해",
+   "sample": "기 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:35",
+   "branch": "를 가져온다",
+   "sample": "를 가져온다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:35",
+   "branch": "을 가져온다",
+   "sample": "을 가져온다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:35",
+   "branch": "를 가져오고",
+   "sample": "를 가져오고",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:35",
+   "branch": "변화를 일으킨다",
+   "sample": "변화를 일으킨다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:35",
+   "branch": "미래를 만든다",
+   "sample": "미래를 만든다",
+   "verdict": "caught",
+   "hits": [
+    "A12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:36",
+   "branch": "라는 점에서",
+   "sample": "라는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:36",
+   "branch": "다는 점에서",
+   "sample": "다는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:40",
+   "branch": "할 것이다",
+   "sample": "할 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:40",
+   "branch": "될 것이다",
+   "sample": "될 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:40",
+   "branch": "날 것이다",
+   "sample": "날 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:40",
+   "branch": "것이며",
+   "sample": "것이며",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "D:40",
+   "branch": "것입니다",
+   "sample": "것입니다",
+   "verdict": "caught",
+   "hits": [
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-1",
+   "branch": "에 대해",
+   "sample": "에 대해",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-1",
+   "branch": "에 대해서",
+   "sample": "에 대해서",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-1",
+   "branch": "에 대한",
+   "sample": "에 대한",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-2",
+   "branch": "를 통해",
+   "sample": "를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-2",
+   "branch": "을 통해",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-2",
+   "branch": "통하여",
+   "sample": "통하여",
+   "verdict": "caught",
+   "hits": [
+    "A05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-3",
+   "branch": "에 있어서",
+   "sample": "에 있어서",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-3",
+   "branch": "에 있어",
+   "sample": "에 있어",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-3",
+   "branch": "함에 있어",
+   "sample": "함에 있어",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-4",
+   "branch": "라는 점에서",
+   "sample": "라는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-4",
+   "branch": "다는 점에서",
+   "sample": "다는 점에서",
+   "verdict": "caught",
+   "hits": [
+    "A09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-5",
+   "branch": "와 관련하여",
+   "sample": "와 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-5",
+   "branch": "과 관련하여",
+   "sample": "과 관련하여",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-5",
+   "branch": "와 관련된",
+   "sample": "와 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-5",
+   "branch": "과 관련된",
+   "sample": "과 관련된",
+   "verdict": "caught",
+   "hits": [
+    "A07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "의 진행",
+   "sample": "의 진행",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "의 향상",
+   "sample": "의 향상",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "을 실시",
+   "sample": "을 실시",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "를 실시",
+   "sample": "를 실시",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "을 수행",
+   "sample": "을 수행",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "를 수행",
+   "sample": "를 수행",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "을 진행",
+   "sample": "을 진행",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "를 진행",
+   "sample": "를 진행",
+   "verdict": "caught",
+   "hits": [
+    "A29"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "을 도모",
+   "sample": "을 도모",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "를 도모",
+   "sample": "를 도모",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "에 기반하여",
+   "sample": "에 기반하여",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "를 바탕으로",
+   "sample": "를 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-6",
+   "branch": "을 바탕으로",
+   "sample": "을 바탕으로",
+   "verdict": "caught",
+   "hits": [
+    "A08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-7",
+   "branch": "가지고 있",
+   "sample": "가지고 있",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-7",
+   "branch": "를 가진다",
+   "sample": "를 가진다",
+   "verdict": "caught",
+   "hits": [
+    "A03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-7",
+   "branch": "을 가진다",
+   "sample": "을 가진다",
+   "verdict": "caught",
+   "hits": [
+    "A03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-7",
+   "branch": "를 가지다",
+   "sample": "를 가지다",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-7",
+   "branch": "을 가지다",
+   "sample": "을 가지다",
+   "verdict": "caught",
+   "hits": [
+    "A27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "되어지",
+   "sample": "되어지",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "되어진",
+   "sample": "되어진",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "보여지",
+   "sample": "보여지",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "보여진",
+   "sample": "보여진",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "지게 된다",
+   "sample": "지게 된다",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "A17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-8",
+   "branch": "여겨진다",
+   "sample": "여겨진다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-9",
+   "branch": "에 의해",
+   "sample": "에 의해",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-10",
+   "branch": "수 있다",
+   "sample": "수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-10",
+   "branch": "수 있습니다",
+   "sample": "수 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-11",
+   "branch": "을 위해",
+   "sample": "을 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-11",
+   "branch": "를 위해",
+   "sample": "를 위해",
+   "verdict": "caught",
+   "hits": [
+    "A11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-16",
+   "branch": "그는",
+   "sample": "그는",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-16",
+   "branch": "그녀는",
+   "sample": "그녀는",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-16",
+   "branch": "그것은",
+   "sample": "그것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-16",
+   "branch": "그들은",
+   "sample": "그들은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-16",
+   "branch": "이것은",
+   "sample": "이것은",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-17",
+   "branch": "들이",
+   "sample": "들이",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-17",
+   "branch": "들을",
+   "sample": "들을",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-17",
+   "branch": "들은",
+   "sample": "들은",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-17",
+   "branch": "들의",
+   "sample": "들의",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "에서의",
+   "sample": "에서의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "에로의",
+   "sample": "에로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "으로의",
+   "sample": "으로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "로의",
+   "sample": "로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "에의",
+   "sample": "에의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "으로부터의",
+   "sample": "으로부터의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:A-19",
+   "branch": "로부터의",
+   "sample": "로부터의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:B-1",
+   "branch": "[가-힣]+\\([A-Za-z][A-Za-z ]+\\)",
+   "sample": "해(AA)",
+   "verdict": "caught",
+   "hits": [
+    "B01",
+    "J06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-5",
+   "branch": "🚀",
+   "sample": "🚀",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-5",
+   "branch": "💡",
+   "sample": "💡",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-5",
+   "branch": "✨",
+   "sample": "✨",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-5",
+   "branch": "🔥",
+   "sample": "🔥",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-7",
+   "branch": "먼저",
+   "sample": "먼저",
+   "verdict": "caught",
+   "hits": [
+    "C15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-7",
+   "branch": "반면",
+   "sample": "반면",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "L02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-7",
+   "branch": "결국",
+   "sample": "결국",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "L02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-8",
+   "branch": "인가",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "'인가요', '인가(認可)'처럼 다른 낱말 안에 든 글자다. 'A인가?'와 'A인가, '는 C06 이 잡는다"
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-9",
+   "branch": "(1)",
+   "sample": "(1)",
+   "verdict": "caught",
+   "hits": [
+    "J10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-9",
+   "branch": "(2)",
+   "sample": "(2)",
+   "verdict": "caught",
+   "hits": [
+    "J10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-9",
+   "branch": "(3)",
+   "sample": "(3)",
+   "verdict": "caught",
+   "hits": [
+    "J10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-10",
+   "branch": "# .+: .+",
+   "sample": "# 해해: 해해",
+   "verdict": "caught",
+   "hits": [
+    "J07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "고,",
+   "sample": "고,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "며,",
+   "sample": "며,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "지만,",
+   "sample": "지만,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "면서,",
+   "sample": "면서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "아서,",
+   "sample": "아서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:C-11",
+   "branch": "어서,",
+   "sample": "어서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "결론적으로",
+   "sample": "결론적으로",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "이를 통해",
+   "sample": "이를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "H02",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "그러므로",
+   "sample": "그러므로",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "요약하면",
+   "sample": "요약하면",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-1",
+   "branch": "정리하면",
+   "sample": "정리하면",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-2",
+   "branch": "시사하는 바가 크",
+   "sample": "시사하는 바가 크",
+   "verdict": "caught",
+   "hits": [
+    "D02",
+    "F08",
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-2",
+   "branch": "주목할 만하",
+   "sample": "주목할 만하",
+   "verdict": "caught",
+   "hits": [
+    "D02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-3",
+   "branch": "본질적으로",
+   "sample": "본질적으로",
+   "verdict": "caught",
+   "hits": [
+    "D03",
+    "L:N-X-12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-3",
+   "branch": "핵심적으로",
+   "sample": "핵심적으로",
+   "verdict": "caught",
+   "hits": [
+    "D03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "다채로운",
+   "sample": "다채로운",
+   "verdict": "caught",
+   "hits": [
+    "L:W-17"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "풍부한",
+   "sample": "풍부한",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "깊이 있는",
+   "sample": "깊이 있는",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "진정한",
+   "sample": "진정한",
+   "verdict": "caught",
+   "hits": [
+    "L:W-18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "궁극적으로",
+   "sample": "궁극적으로",
+   "verdict": "caught",
+   "hits": [
+    "D03",
+    "L:N-L-78"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "중추적인",
+   "sample": "중추적인",
+   "verdict": "caught",
+   "hits": [
+    "L:W-19"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "필수적인",
+   "sample": "필수적인",
+   "verdict": "caught",
+   "hits": [
+    "L:W-20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "혁신적인",
+   "sample": "혁신적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "독보적인",
+   "sample": "독보적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "파격적인",
+   "sample": "파격적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "압도적인",
+   "sample": "압도적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "획기적인",
+   "sample": "획기적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "아우르",
+   "sample": "아우르",
+   "verdict": "caught",
+   "hits": [
+    "L:W-21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "녹여내",
+   "sample": "녹여내",
+   "verdict": "caught",
+   "hits": [
+    "L:W-22"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "담아내",
+   "sample": "담아내",
+   "verdict": "caught",
+   "hits": [
+    "L:W-23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "선사하",
+   "sample": "선사하",
+   "verdict": "caught",
+   "hits": [
+    "L:W-24"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "자리매김",
+   "sample": "자리매김",
+   "verdict": "caught",
+   "hits": [
+    "L:W-25"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "발돋움",
+   "sample": "발돋움",
+   "verdict": "caught",
+   "hits": [
+    "L:W-26"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "방증",
+   "sample": "방증",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-4",
+   "branch": "의 향연",
+   "sample": "의 향연",
+   "verdict": "caught",
+   "hits": [
+    "L:W-27"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "할 때다",
+   "sample": "할 때다",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "해야 한다",
+   "sample": "해야 한다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "지금이야말로",
+   "sample": "지금이야말로",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "귀추가 주목",
+   "sample": "귀추가 주목",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "무한한 가능성",
+   "sample": "무한한 가능성",
+   "verdict": "caught",
+   "hits": [
+    "L:W-38"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "밝은 미래",
+   "sample": "밝은 미래",
+   "verdict": "caught",
+   "hits": [
+    "L:W-39"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-6",
+   "branch": "행보가 기대",
+   "sample": "행보가 기대",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-7",
+   "branch": "에서 [가-힣]+로",
+   "sample": "에서 해로",
+   "verdict": "caught",
+   "hits": [
+    "D25"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "단순한 .+를 넘어",
+   "sample": "단순한 해를 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "이정표",
+   "sample": "이정표",
+   "verdict": "caught",
+   "hits": [
+    "D11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "한 획을 그",
+   "sample": "한 획을 그",
+   "verdict": "caught",
+   "hits": [
+    "L:W-42"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "새로운 지평",
+   "sample": "새로운 지평",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "의 산물",
+   "sample": "의 산물",
+   "verdict": "caught",
+   "hits": [
+    "L:W-41"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "을 상징",
+   "sample": "을 상징",
+   "verdict": "caught",
+   "hits": [
+    "L:W-40"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-8",
+   "branch": "를 상징",
+   "sample": "를 상징",
+   "verdict": "caught",
+   "hits": [
+    "L:W-40"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-9",
+   "branch": "전문가들은",
+   "sample": "전문가들은",
+   "verdict": "caught",
+   "hits": [
+    "A14",
+    "D09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-9",
+   "branch": "많은 사람들이",
+   "sample": "많은 사람들이",
+   "verdict": "caught",
+   "hits": [
+    "A14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:D-9",
+   "branch": "로 알려져 있",
+   "sample": "로 알려져 있",
+   "verdict": "caught",
+   "hits": [
+    "A28"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:E-2",
+   "branch": "고 있다",
+   "sample": "고 있다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:E-2",
+   "branch": "고 있습니다",
+   "sample": "고 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-2",
+   "branch": "단순한 .+가 아니",
+   "sample": "단순한 해가 아니",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-2",
+   "branch": "단순한 .+이 아니",
+   "sample": "단순한 해이 아니",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-2",
+   "branch": "에서 .+까지",
+   "sample": "에서 해까지",
+   "verdict": "caught",
+   "hits": [
+    "A30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-4",
+   "branch": "성 ",
+   "sample": "성 ",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (nominal_suffix_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-4",
+   "branch": "적 ",
+   "sample": "적 ",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-4",
+   "branch": "화 ",
+   "sample": "화 ",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (nominal_suffix_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-5",
+   "branch": "적 함의",
+   "sample": "적 함의",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07",
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:F-5",
+   "branch": "적 기반",
+   "sample": "적 기반",
+   "verdict": "caught",
+   "hits": [
+    "F03",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-1",
+   "branch": "할 것이다",
+   "sample": "할 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-1",
+   "branch": "될 것이다",
+   "sample": "될 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-1",
+   "branch": "것입니다",
+   "sample": "것입니다",
+   "verdict": "caught",
+   "hits": [
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-2",
+   "branch": "로 보인다",
+   "sample": "로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-2",
+   "branch": "인 듯하다",
+   "sample": "인 듯하다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-2",
+   "branch": "듯하다",
+   "sample": "듯하다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-3",
+   "branch": "장점도 있지만",
+   "sample": "장점도 있지만",
+   "verdict": "caught",
+   "hits": [
+    "G03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-3",
+   "branch": "신중하게",
+   "sample": "신중하게",
+   "verdict": "caught",
+   "hits": [
+    "L:W-53"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-3",
+   "branch": "균형",
+   "sample": "균형",
+   "verdict": "caught",
+   "hits": [
+    "L:W-54"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-4",
+   "branch": "공개된 정보가 제한적",
+   "sample": "공개된 정보가 제한적",
+   "verdict": "caught",
+   "hits": [
+    "F07",
+    "G04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:G-4",
+   "branch": "로 추정된다",
+   "sample": "로 추정된다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "또한",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "나아가",
+   "sample": "나아가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "아울러",
+   "sample": "아울러",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "게다가",
+   "sample": "게다가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "더욱이",
+   "sample": "더욱이",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-1",
+   "branch": "더불어",
+   "sample": "더불어",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-3",
+   "branch": "이는 ",
+   "sample": "이는 ",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-3",
+   "branch": "이 점에서",
+   "sample": "이 점에서",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-3",
+   "branch": "이 관점에서",
+   "sample": "이 관점에서",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:H-4",
+   "branch": "즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-1",
+   "branch": "인 것이다",
+   "sample": "인 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-1",
+   "branch": "한 것이다",
+   "sample": "한 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-1",
+   "branch": "진정한 문제는",
+   "sample": "진정한 문제는",
+   "verdict": "caught",
+   "hits": [
+    "D17",
+    "L:W-18"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-1",
+   "branch": "결국 중요한 것은",
+   "sample": "결국 중요한 것은",
+   "verdict": "caught",
+   "hits": [
+    "C15",
+    "D17",
+    "L02",
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-2",
+   "branch": "라는 점에 있다",
+   "sample": "라는 점에 있다",
+   "verdict": "caught",
+   "hits": [
+    "I01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-2",
+   "branch": "다는 점에 있다",
+   "sample": "다는 점에 있다",
+   "verdict": "caught",
+   "hits": [
+    "I01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-3",
+   "branch": "다는 뜻이다",
+   "sample": "다는 뜻이다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-3",
+   "branch": "다는 의미다",
+   "sample": "다는 의미다",
+   "verdict": "caught",
+   "hits": [
+    "I02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "것이 중요하다",
+   "sample": "것이 중요하다",
+   "verdict": "caught",
+   "hits": [
+    "I03",
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "할 필요가 있다",
+   "sample": "할 필요가 있다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "명심해야",
+   "sample": "명심해야",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "지금부터",
+   "sample": "지금부터",
+   "verdict": "caught",
+   "hits": [
+    "L:W-77"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "살펴보자",
+   "sample": "살펴보자",
+   "verdict": "caught",
+   "hits": [
+    "C07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "살펴보겠습니다",
+   "sample": "살펴보겠습니다",
+   "verdict": "caught",
+   "hits": [
+    "C07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:I-4",
+   "branch": "들어가기에 앞서",
+   "sample": "들어가기에 앞서",
+   "verdict": "caught",
+   "hits": [
+    "C07",
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-1",
+   "branch": "**",
+   "sample": "**핵심**은 속도다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "—",
+   "sample": "—",
+   "verdict": "caught",
+   "hits": [
+    "J03",
+    "U-dash"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "–",
+   "sample": "–",
+   "verdict": "caught",
+   "hits": [
+    "J03",
+    "U-dash"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "·",
+   "sample": "·",
+   "verdict": "caught",
+   "hits": [
+    "U-middot"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "~",
+   "sample": "오늘도 즐거운 하루 보내세요~",
+   "verdict": "caught-context",
+   "hits": [
+    "J12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "“",
+   "sample": "“혁신”이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "”",
+   "sample": "“혁신”이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "‘",
+   "sample": "‘혁신’이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-2",
+   "branch": "’",
+   "sample": "‘혁신’이라는 말을 또 썼다.",
+   "verdict": "caught-context",
+   "hits": [
+    "J05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-3",
+   "branch": "- ",
+   "sample": "- 사과를 샀다\n- 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-3",
+   "branch": "* ",
+   "sample": "* 사과를 샀다\n* 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "K:J-3",
+   "branch": "1. ",
+   "sample": "1. 사과를 샀다\n2. 배를 샀다",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (bullet_share_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-1",
+   "branch": "물론이죠",
+   "sample": "물론이죠",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-1",
+   "branch": "좋은 질문이에요",
+   "sample": "좋은 질문이에요",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-1",
+   "branch": "도움이 되었으면",
+   "sample": "도움이 되었으면",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-1",
+   "branch": "더 궁금한 점이 있으면",
+   "sample": "더 궁금한 점이 있으면",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-1",
+   "branch": "아래는 .+입니다",
+   "sample": "아래는 해입니다",
+   "verdict": "caught",
+   "hits": [
+    "K08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "K:K-2",
+   "branch": "훌륭한 지적",
+   "sample": "훌륭한 지적",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-01",
+   "branch": "하고 있다",
+   "sample": "하고 있다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-01",
+   "branch": "하고 있습니다",
+   "sample": "하고 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-01",
+   "branch": "되어 있다",
+   "sample": "되어 있다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-01",
+   "branch": "되어 있습니다",
+   "sample": "되어 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-02",
+   "branch": "는 것이다",
+   "sample": "는 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-02",
+   "branch": "는 것입니다",
+   "sample": "는 것입니다",
+   "verdict": "caught",
+   "hits": [
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-02",
+   "branch": "라는 것입니다",
+   "sample": "라는 것입니다",
+   "verdict": "caught",
+   "hits": [
+    "I02",
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-03",
+   "branch": "수 있",
+   "sample": "할 수 있는 일이 많다.",
+   "verdict": "caught-context",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-03",
+   "branch": "수도 있",
+   "sample": "그럴 수도 있는 일이다.",
+   "verdict": "caught-context",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-03",
+   "branch": "지도 모",
+   "sample": "비가 올지도 모른다.",
+   "verdict": "caught-context",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-06",
+   "branch": "고,",
+   "sample": "고,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-06",
+   "branch": "며,",
+   "sample": "며,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-06",
+   "branch": "지만,",
+   "sample": "지만,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-06",
+   "branch": "아서,",
+   "sample": "아서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-00-06",
+   "branch": "어서,",
+   "sample": "어서,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-01",
+   "branch": "매우 ",
+   "sample": "매우 ",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-02",
+   "branch": "정말 ",
+   "sample": "정말 ",
+   "verdict": "caught",
+   "hits": [
+    "L:W-43"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-03",
+   "branch": "굉장히 ",
+   "sample": "굉장히 ",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-04",
+   "branch": "매우 유용",
+   "sample": "매우 유용",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-05",
+   "branch": "엄청난",
+   "sample": "엄청난",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-06",
+   "branch": "한층 더",
+   "sample": "한층 더",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-07",
+   "branch": "더더욱",
+   "sample": "더더욱",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-08",
+   "branch": "보다 ",
+   "sample": "보다 효율적인 방법을 찾았다.",
+   "verdict": "caught-context",
+   "hits": [
+    "A25",
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-01-09",
+   "branch": "너무나도",
+   "sample": "너무나도",
+   "verdict": "caught",
+   "hits": [
+    "F01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-01",
+   "branch": "다양한",
+   "sample": "다양한",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-02",
+   "branch": "폭넓은",
+   "sample": "폭넓은",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-03",
+   "branch": "혁신적인",
+   "sample": "혁신적인",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-04",
+   "branch": "효과적인",
+   "sample": "효과적인",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-05",
+   "branch": "체계적인",
+   "sample": "체계적인",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-06",
+   "branch": "광범위한",
+   "sample": "광범위한",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-07",
+   "branch": "포괄적인",
+   "sample": "포괄적인",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-08",
+   "branch": "종합적인",
+   "sample": "종합적인",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-09",
+   "branch": "전반적인",
+   "sample": "전반적인",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-10",
+   "branch": "특별한 의미",
+   "sample": "특별한 의미",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-11",
+   "branch": "의미 있는",
+   "sample": "의미 있는",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-12",
+   "branch": "가치 있는",
+   "sample": "가치 있는",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-13",
+   "branch": "단순한 .+를 넘어",
+   "sample": "단순한 해를 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-13",
+   "branch": "단순한 .+을 넘어",
+   "sample": "단순한 해을 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-14",
+   "branch": "이정표",
+   "sample": "이정표",
+   "verdict": "caught",
+   "hits": [
+    "D11"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-02-15",
+   "branch": "새로운 지평",
+   "sample": "새로운 지평",
+   "verdict": "caught",
+   "hits": [
+    "D10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-01",
+   "branch": "에 대해 말씀드리자면",
+   "sample": "에 대해 말씀드리자면",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-02",
+   "branch": "다음과 같습니다",
+   "sample": "다음과 같습니다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-63"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-03",
+   "branch": "저는",
+   "sample": "저는",
+   "verdict": "caught",
+   "hits": [
+    "A21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-04",
+   "branch": "라는 것입니다",
+   "sample": "라는 것입니다",
+   "verdict": "caught",
+   "hits": [
+    "I02",
+    "I04",
+    "U-geosida"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-05",
+   "branch": "에 있어서",
+   "sample": "에 있어서",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-06",
+   "branch": "함에 있어",
+   "sample": "함에 있어",
+   "verdict": "caught",
+   "hits": [
+    "A01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-07",
+   "branch": "에 다름 아니",
+   "sample": "에 다름 아니",
+   "verdict": "caught",
+   "hits": [
+    "A22"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-08",
+   "branch": "에 의해",
+   "sample": "에 의해",
+   "verdict": "caught",
+   "hits": [
+    "A04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-09",
+   "branch": "을 통해",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-09",
+   "branch": "를 통해",
+   "sample": "를 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-10",
+   "branch": "에 대한",
+   "sample": "에 대한",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-11",
+   "branch": "에서의",
+   "sample": "에서의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-11",
+   "branch": "으로의",
+   "sample": "으로의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-13",
+   "branch": "—",
+   "sample": "—",
+   "verdict": "caught",
+   "hits": [
+    "J03",
+    "U-dash"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-14",
+   "branch": "일컬어",
+   "sample": "일컬어",
+   "verdict": "caught",
+   "hits": [
+    "A22"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-03-15",
+   "branch": "이른바",
+   "sample": "이른바",
+   "verdict": "caught",
+   "hits": [
+    "A22"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-01",
+   "branch": "인 것이다",
+   "sample": "인 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-02",
+   "branch": "인 것이다",
+   "sample": "인 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-03",
+   "branch": "하는 것이다",
+   "sample": "하는 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-04",
+   "branch": "이러한 이유로",
+   "sample": "이러한 이유로",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-05",
+   "branch": "이러한 상황에서",
+   "sample": "이러한 상황에서",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-06",
+   "branch": "이러한 사실은",
+   "sample": "이러한 사실은",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-07",
+   "branch": "이러한 방식으로",
+   "sample": "이러한 방식으로",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-08",
+   "branch": "해당 ",
+   "sample": "해당 ",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-09",
+   "branch": "해당 ",
+   "sample": "해당 ",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-04-10",
+   "branch": "해당 사항",
+   "sample": "해당 사항",
+   "verdict": "caught",
+   "hits": [
+    "F06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-01",
+   "branch": "안녕하세요! 오늘은",
+   "sample": "안녕하세요! 오늘은",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-02",
+   "branch": "빠르게 변화하는",
+   "sample": "빠르게 변화하는",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-02",
+   "branch": "오늘날의",
+   "sample": "오늘날의",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-03",
+   "branch": "궁금하셨을 텐데요",
+   "sample": "궁금하셨을 텐데요",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-04",
+   "branch": "많은 분들이",
+   "sample": "많은 분들이",
+   "verdict": "caught",
+   "hits": [
+    "L:W-73"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-05",
+   "branch": "에 대해 알아보겠습니다",
+   "sample": "에 대해 알아보겠습니다",
+   "verdict": "caught",
+   "hits": [
+    "A06",
+    "C07",
+    "U-daehan"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-06",
+   "branch": "살펴보도록 하겠습니다",
+   "sample": "살펴보도록 하겠습니다",
+   "verdict": "caught",
+   "hits": [
+    "C07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-07",
+   "branch": "오늘 이 글에서는",
+   "sample": "오늘 이 글에서는",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-08",
+   "branch": "본격적으로",
+   "sample": "본격적으로",
+   "verdict": "caught",
+   "hits": [
+    "L:W-74"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-08",
+   "branch": "시작하기 전에",
+   "sample": "시작하기 전에",
+   "verdict": "caught",
+   "hits": [
+    "D20"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-09",
+   "branch": "도움이 되셨길 바랍니다",
+   "sample": "도움이 되셨길 바랍니다",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-10",
+   "branch": "궁금한 점이 있으시면",
+   "sample": "궁금한 점이 있으시면",
+   "verdict": "caught",
+   "hits": [
+    "K01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-11",
+   "branch": "감사합니다!",
+   "sample": "감사합니다!",
+   "verdict": "caught",
+   "hits": [
+    "D23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-12",
+   "branch": "해봅시다!",
+   "sample": "해봅시다!",
+   "verdict": "caught",
+   "hits": [
+    "D23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-13",
+   "branch": "응원합니다",
+   "sample": "응원합니다",
+   "verdict": "caught",
+   "hits": [
+    "D21"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-14",
+   "branch": "이상으로",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "'기대 이상으로'처럼 비교에 쓰는 말과 겉모양이 같다. '이상으로 ~을 마치겠습니다'는 D21 이, '마치겠습니다'는 W-75 가 잡는다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-14",
+   "branch": "마치겠습니다",
+   "sample": "마치겠습니다",
+   "verdict": "caught",
+   "hits": [
+    "L:W-75"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-15",
+   "branch": "반갑습니다",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "인사말 '반갑습니다' 자체다. 원본 조건이 '상대가 만든 결과물, 도움, 제안에 반갑다고 할 때'로 좁히고, 그 꼴은 K06 이 잡는다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-16",
+   "branch": "반갑습니다",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "위와 같다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-17",
+   "branch": "반갑습니다",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "위와 같다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-05-18",
+   "branch": "반갑습니다",
+   "sample": null,
+   "verdict": "excluded",
+   "hits": [],
+   "why": "위와 같다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-01",
+   "branch": "이 될 수 있습니다",
+   "sample": "이 될 수 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-01",
+   "branch": "가 될 수 있습니다",
+   "sample": "가 될 수 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-02",
+   "branch": "되어집니다",
+   "sample": "되어집니다",
+   "verdict": "caught",
+   "hits": [
+    "A02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-02",
+   "branch": "되어진다",
+   "sample": "되어진다",
+   "verdict": "caught",
+   "hits": [
+    "A02",
+    "U-double_passive"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-03",
+   "branch": "고려되어야",
+   "sample": "고려되어야",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-04",
+   "branch": "요구됩니다",
+   "sample": "요구됩니다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-04",
+   "branch": "요구된다",
+   "sample": "요구된다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-05",
+   "branch": "활용되어 왔",
+   "sample": "활용되어 왔",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-06",
+   "branch": "평가되고 있",
+   "sample": "평가되고 있",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-07",
+   "branch": "인식되어 있",
+   "sample": "인식되어 있",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-08",
+   "branch": "진행되어 왔",
+   "sample": "진행되어 왔",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-09",
+   "branch": "주어진다",
+   "sample": "주어진다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-06-10",
+   "branch": "발견된다",
+   "sample": "발견된다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-01",
+   "branch": "또한",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-02",
+   "branch": "뿐만 아니라",
+   "sample": "뿐만 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-03",
+   "branch": "더불어",
+   "sample": "더불어",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-04",
+   "branch": "나아가",
+   "sample": "나아가",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-05",
+   "branch": "한편",
+   "sample": "한편",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-06",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-07",
+   "branch": "그러므로",
+   "sample": "그러므로",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-08",
+   "branch": "결론적으로",
+   "sample": "결론적으로",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-09",
+   "branch": "즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-09",
+   "branch": "다시 말해",
+   "sample": "다시 말해",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-10",
+   "branch": "아울러",
+   "sample": "아울러",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-11",
+   "branch": "한마디로",
+   "sample": "한마디로",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-07-12",
+   "branch": "요컨대",
+   "sample": "요컨대",
+   "verdict": "caught",
+   "hits": [
+    "D01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-08-01",
+   "branch": "세 가지 요소",
+   "sample": "세 가지 요소",
+   "verdict": "caught",
+   "hits": [
+    "L:W-61"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-08-02",
+   "branch": "첫째,",
+   "sample": "첫째,",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-08-02",
+   "branch": "둘째,",
+   "sample": "둘째,",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-08-02",
+   "branch": "셋째,",
+   "sample": "셋째,",
+   "verdict": "caught",
+   "hits": [
+    "C04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09-01",
+   "branch": "하시기 바랍니다",
+   "sample": "하시기 바랍니다",
+   "verdict": "caught",
+   "hits": [
+    "K07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09-02",
+   "branch": "하십니다",
+   "sample": "하십니다",
+   "verdict": "caught",
+   "hits": [
+    "K07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09-03",
+   "branch": "하옵니다",
+   "sample": "하옵니다",
+   "verdict": "caught",
+   "hits": [
+    "K05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09-04",
+   "branch": "분들께서는",
+   "sample": "분들께서는",
+   "verdict": "caught",
+   "hits": [
+    "K05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09-05",
+   "branch": "가능하시다면",
+   "sample": "가능하시다면",
+   "verdict": "caught",
+   "hits": [
+    "K05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09A-01",
+   "branch": "다.",
+   "sample": "다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09A-01",
+   "branch": "한다.",
+   "sample": "한다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09A-01",
+   "branch": "된다.",
+   "sample": "된다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09A-01",
+   "branch": "있다.",
+   "sample": "있다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-09A-01",
+   "branch": "이다.",
+   "sample": "이다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-10-01",
+   "branch": "🚀",
+   "sample": "🚀",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-10-01",
+   "branch": "✨",
+   "sample": "✨",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-10-01",
+   "branch": "🔥",
+   "sample": "🔥",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-10-03",
+   "branch": "✅",
+   "sample": "✅",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-10-03",
+   "branch": "⏳",
+   "sample": "⏳",
+   "verdict": "caught",
+   "hits": [
+    "J02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-01",
+   "branch": "일 수도 있습니다",
+   "sample": "일 수도 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-01",
+   "branch": "수도 있습니다",
+   "sample": "수도 있습니다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-02",
+   "branch": "라고 할 수 있",
+   "sample": "라고 할 수 있",
+   "verdict": "caught",
+   "hits": [
+    "D12"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-03",
+   "branch": "인 것 같습니다",
+   "sample": "인 것 같습니다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-03",
+   "branch": "것 같습니다",
+   "sample": "것 같습니다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-04",
+   "branch": "아마도",
+   "sample": "아마도",
+   "verdict": "caught",
+   "hits": [
+    "L:W-59"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-04",
+   "branch": "어쩌면",
+   "sample": "어쩌면",
+   "verdict": "caught",
+   "hits": [
+    "D15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-05",
+   "branch": "제 생각에는",
+   "sample": "제 생각에는",
+   "verdict": "caught",
+   "hits": [
+    "L:W-60"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-06",
+   "branch": "어느 정도는",
+   "sample": "어느 정도는",
+   "verdict": "caught",
+   "hits": [
+    "G05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-07",
+   "branch": "일반적으로는",
+   "sample": "일반적으로는",
+   "verdict": "caught",
+   "hits": [
+    "G05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-08",
+   "branch": "대부분의 경우",
+   "sample": "대부분의 경우",
+   "verdict": "caught",
+   "hits": [
+    "G05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-11-09",
+   "branch": "여러 가지 측면에서",
+   "sample": "여러 가지 측면에서",
+   "verdict": "caught",
+   "hits": [
+    "F02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-01",
+   "branch": "일정상",
+   "sample": "일정상",
+   "verdict": "caught",
+   "hits": [
+    "L:W-55"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-02",
+   "branch": "활용",
+   "sample": "활용",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-03",
+   "branch": "을 활용한",
+   "sample": "을 활용한",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-03",
+   "branch": "를 활용한",
+   "sample": "를 활용한",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-04",
+   "branch": "시사한다",
+   "sample": "시사한다",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-04",
+   "branch": "시사합니다",
+   "sample": "시사합니다",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-05",
+   "branch": "극대화",
+   "sample": "극대화",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-06",
+   "branch": "강화",
+   "sample": "강화",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-07",
+   "branch": "통합",
+   "sample": "통합",
+   "verdict": "caught",
+   "hits": [
+    "L:W-56"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-08",
+   "branch": "지속",
+   "sample": "지속",
+   "verdict": "caught",
+   "hits": [
+    "L:W-57"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-09",
+   "branch": "의 관점에서",
+   "sample": "의 관점에서",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-10",
+   "branch": "극복",
+   "sample": "극복",
+   "verdict": "caught",
+   "hits": [
+    "L:W-58"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-11",
+   "branch": "도모",
+   "sample": "도모",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-12",
+   "branch": "도출",
+   "sample": "도출",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-13",
+   "branch": "모색",
+   "sample": "모색",
+   "verdict": "caught",
+   "hits": [
+    "F05"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-14",
+   "branch": "함의",
+   "sample": "함의",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-15",
+   "branch": "방증",
+   "sample": "방증",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-16",
+   "branch": "저변",
+   "sample": "저변",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-12-17",
+   "branch": "의 일환으로",
+   "sample": "의 일환으로",
+   "verdict": "caught",
+   "hits": [
+    "F08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-01",
+   "branch": ",",
+   "sample": ",",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (comma_sentence_pct)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-08",
+   "branch": "또한",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-08",
+   "branch": "따라서",
+   "sample": "따라서",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-08",
+   "branch": "즉",
+   "sample": "즉",
+   "verdict": "caught",
+   "hits": [
+    "H03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-08",
+   "branch": "한편",
+   "sample": "한편",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-08",
+   "branch": "뿐만 아니라",
+   "sample": "뿐만 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-09",
+   "branch": "ㅋㅋ",
+   "sample": "ㅋㅋ",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (informal_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-09",
+   "branch": "ㅎㅎ",
+   "sample": "ㅎㅎ",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (informal_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-09",
+   "branch": "ㅠㅠ",
+   "sample": "ㅠㅠ",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (informal_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-09",
+   "branch": "?!",
+   "sample": "?!",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (informal_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-09",
+   "branch": "...",
+   "sample": "...",
+   "verdict": "metric",
+   "hits": [],
+   "why": "낱말 하나가 아니라 비율이나 반복을 재는 항목이라 1층 지표가 잰다 (informal_100)"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-10",
+   "branch": "다.",
+   "sample": "다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-10",
+   "branch": "한다.",
+   "sample": "한다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-10",
+   "branch": "된다.",
+   "sample": "된다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-10",
+   "branch": "있다.",
+   "sample": "있다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "hint",
+   "key": "T:dot-B-10",
+   "branch": "이다.",
+   "sample": "이다.",
+   "verdict": "guard",
+   "hits": [],
+   "why": "고친 뒤 검문(guard.py)이 원문과 견줘 본다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:HAYEOT_RE#66",
+   "branch": "하였",
+   "sample": "하였",
+   "verdict": "guard",
+   "hits": [],
+   "why": "'하였'이 늘었는지 보는 검문. guard.py source_gates 로 옮겼다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:HAESS_RE#67",
+   "branch": "했",
+   "sample": "했",
+   "verdict": "guard",
+   "hits": [],
+   "why": "같은 검문에서 원문이 '했'을 쓰는지 보는 것. guard.py source_gates 로 옮겼다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:_HEADING_PREFIX#155",
+   "branch": "^(?:#{1,6}\\s+|[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫ]+\\.\\s*|\\d{1,2}\\.\\s+|\\(\\d{1,2}\\)\\s*|제\\d+[장절]\\s*)",
+   "sample": "# ",
+   "verdict": "guard",
+   "hits": [],
+   "why": "제목 줄을 찾는 것. guard.py headings_of 로 옮겼다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:_PROSE_ENDING#163",
+   "branch": "(?:다|요|음|함|까)\\s*[.?!]$",
+   "sample": "다 .",
+   "verdict": "guard",
+   "hits": [],
+   "why": "짧은 본문 문장을 제목에서 빼는 것. guard.py headings_of 로 옮겼다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:_SPEECH_MARK_RE#409",
+   "branch": "말했|말한다|밝혔|밝힌|강조했|강조한|언급|설명했|설명한다|전했|덧붙|지적했|지적한다|답했|묻자|물었|따르면|촉구|당부|호소|주장했|경고했",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "인용 뒤 발화 동사를 찾아 인용문 경계를 정하는 부품. 이 스킬 guard 는 따옴표 안 글을 그대로 견준다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:_ATTRIB_AFTER_RE#418",
+   "branch": "^[\"\"\\\"]?\\s*(?:[이으]?라고|고|[으]?로)\\s*[가-힣]{1,8}(?:하|했|한다|된다|였|입니다)",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "인용 뒤 '라고 말했다' 꼴을 찾는 부품. 위와 같다"
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#85",
+   "branch": "기록적인\\s*성과",
+   "sample": "기록적인성과",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#86",
+   "branch": "괄목할\\s*만한",
+   "sample": "괄목할 만한",
+   "verdict": "caught",
+   "hits": [
+    "D02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#87",
+   "branch": "로\\s*평가(?:된다|받|되)",
+   "sample": "로 평가된다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#88",
+   "branch": "주목받",
+   "sample": "주목받",
+   "verdict": "caught",
+   "hits": [
+    "D08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#89",
+   "branch": "크게\\s*기여",
+   "sample": "크게 기여",
+   "verdict": "caught",
+   "hits": [
+    "D08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#90",
+   "branch": "중요한\\s*역할을\\s*(?:한다|했다|할)",
+   "sample": "중요한 역할을 한다",
+   "verdict": "caught",
+   "hits": [
+    "D08",
+    "L:W-30"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#91",
+   "branch": "시사하는\\s*바가\\s*크",
+   "sample": "시사하는 바가 크",
+   "verdict": "caught",
+   "hits": [
+    "D02",
+    "F08",
+    "I07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:checks.py:CLICHE_PATTERNS#92",
+   "branch": "의미가\\s*크다",
+   "sample": "의미가 크다",
+   "verdict": "caught",
+   "hits": [
+    "D08"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_diagnosis_rules.py:_NON_DEF_BULLET#54",
+   "branch": "^- (?:예[:：\\s]|처방[:：]|주의[:：]|예외[:：]|_)",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구가 자기 규칙 파일(markdown)을 읽는 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_diagnosis_rules.py:_DEF_LINE#55",
+   "branch": "^- (?:패턴|정의)[:：]\\s*(.+)$",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구의 규칙 파일 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_diagnosis_rules.py:_EXAMPLE_LINE#56",
+   "branch": "^- 예[:：]?\\s*(.+)$",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구의 규칙 파일 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_diagnosis_rules.py:def build#222",
+   "branch": "^  시그니처:\\s*(\\S?)",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구의 규칙 파일 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_diagnosis_rules.py:title#173",
+   "branch": "^\\(보류[^)]*\\)\\s*",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구의 규칙 파일 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_quick_rules.py:_BUDGET_POLICY_RE#76",
+   "branch": "`quick:\\s*true`\\s*는\\s*(\\d+)\\s*개\\s*내외.*?±\\s*(\\d+)\\s*%",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "원본 도구의 작업량 정책 문장을 읽는 파서"
+  },
+  {
+   "kind": "code",
+   "key": "N:restore_modality.py:CLICHE_STRIP#143",
+   "branch": "^(?:그러므로|따라서|결론적으로|요약하면|정리하면|이를\\s*통해)[,\\s]+",
+   "sample": "그러므로,",
+   "verdict": "caught",
+   "hits": [
+    "C10",
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:restore_modality.py:CLICHE_STRIP#144",
+   "branch": "지금이야말로\\s*",
+   "sample": "지금이야말로 ",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:restore_modality.py:CLICHE_STRIP#145",
+   "branch": "바야흐로\\s*",
+   "sample": "바야흐로 ",
+   "verdict": "caught",
+   "hits": [
+    "D06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:strip_injected_commas.py:_CONN_COMMA_RE#31",
+   "branch": "(고|며|지만|면서|는데|아서|어서|여서|해서|져서),(\\s)",
+   "sample": "고, ",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "수\\s*(?:있다|있습니다|있을)",
+   "sample": "수 있다",
+   "verdict": "caught",
+   "hits": [
+    "A10"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "것으로\\s*(?:보인다|보입니다|전망|판단|추정|알려)",
+   "sample": "것으로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "가능성[이도은을에]",
+   "sample": "가능성이",
+   "verdict": "caught",
+   "hits": [
+    "F07"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "[을ㄹ]\\s*수도",
+   "sample": "을 수도",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "수도\\s*있",
+   "sample": "수도 있",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "[로으]\\s*보인다",
+   "sample": "로 보인다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "[로으]\\s*보입니다",
+   "sample": "로 보입니다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "판단된다",
+   "sample": "판단된다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "판단됩니다",
+   "sample": "판단됩니다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "여겨진다",
+   "sample": "여겨진다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "여겨집니다",
+   "sample": "여겨집니다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "해석된다",
+   "sample": "해석된다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "추정된다",
+   "sample": "추정된다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "기대된다",
+   "sample": "기대된다",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "우려된다",
+   "sample": "우려된다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "듯하",
+   "sample": "듯하",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "듯\\s*싶",
+   "sample": "듯 싶",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "것\\s*같다",
+   "sample": "것 같다",
+   "verdict": "caught",
+   "hits": [
+    "G01"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "전망(?:이다|된다|한다|했다|입니다|이며|하고)",
+   "sample": "전망이다",
+   "verdict": "caught",
+   "hits": [
+    "D14"
+   ],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "예상(?:된다|이다|한다|했다|됩니다)",
+   "sample": "예상된다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "단정하기",
+   "sample": "단정하기",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "여지(?:도|가)?\\s*있",
+   "sample": "여지 있",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:verify_gates.py:HEDGE_RE#196",
+   "branch": "배제할\\s*수\\s*없",
+   "sample": "배제할 수 없",
+   "verdict": "guard",
+   "hits": [],
+   "why": "완곡 표현 개수 검문. guard 의 HEDGE_MARKERS"
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#51",
+   "branch": "[가-힣]야\\s*(?:한다|합니다)",
+   "sample": "해야 한다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#51",
+   "branch": "[가-힣]\\s*필요가\\s*있다",
+   "sample": "해 필요가 있다",
+   "verdict": "caught",
+   "hits": [
+    "I03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#51",
+   "branch": "요구된다",
+   "sample": "요구된다",
+   "verdict": "caught",
+   "hits": [
+    "A23"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#52",
+   "branch": "[가이]\\s*아니라",
+   "sample": "가 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#52",
+   "branch": "인가[,\\s]",
+   "sample": "인가,",
+   "verdict": "caught",
+   "hits": [
+    "C06"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#52",
+   "branch": "[을를]\\s*넘어",
+   "sample": "을 넘어",
+   "verdict": "caught",
+   "hits": [
+    "C02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#54",
+   "branch": "(?:^|\\n|\\.\\s+)(?:또한|따라서|즉|나아가|아울러|게다가|더욱이)",
+   "sample": "또한",
+   "verdict": "caught",
+   "hits": [
+    "H01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#55",
+   "branch": "[을를]\\s*통(?:해|하여)",
+   "sample": "을 통해",
+   "verdict": "caught",
+   "hits": [
+    "A05",
+    "U-tonghae"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#56",
+   "branch": "(?:^|\\s)(?:그|그녀|그것|그들|이것|이들)(?:[은는이가을를의]|\\s)",
+   "sample": "그가",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "혁신적",
+   "sample": "혁신적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "획기적",
+   "sample": "획기적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "압도적",
+   "sample": "압도적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "파격적",
+   "sample": "파격적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "폭발적",
+   "sample": "폭발적",
+   "verdict": "caught",
+   "hits": [
+    "D04",
+    "F07"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#57",
+   "branch": "전례\\s*없는",
+   "sample": "전례 없는",
+   "verdict": "caught",
+   "hits": [
+    "D04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#58",
+   "branch": "양쪽\\s*모두",
+   "sample": "양쪽 모두",
+   "verdict": "caught",
+   "hits": [
+    "L:W-52"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#58",
+   "branch": "두\\s*가지\\s*모두",
+   "sample": "두 가지 모두",
+   "verdict": "caught",
+   "hits": [
+    "L:W-52"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#58",
+   "branch": "장점도\\s*있지만",
+   "sample": "장점도 있지만",
+   "verdict": "caught",
+   "hits": [
+    "G03"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#58",
+   "branch": "신중하게",
+   "sample": "신중하게",
+   "verdict": "caught",
+   "hits": [
+    "L:W-53"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#58",
+   "branch": "균형",
+   "sample": "균형",
+   "verdict": "caught",
+   "hits": [
+    "L:W-54"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#60",
+   "branch": "(?:^|\\.\\s+)(?:이는|이\\s*점에서|이\\s*관점에서|이\\s*말은)",
+   "sample": "이는",
+   "verdict": "caught",
+   "hits": [
+    "H02"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#62",
+   "branch": "[가-힣]한\\s*것이다",
+   "sample": "해한 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:build_calibration.py:?#62",
+   "branch": "[가-힣]일\\s*것이다",
+   "sample": "해일 것이다",
+   "verdict": "caught",
+   "hits": [
+    "I04"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics.py:_ENDING_COMMA_RE#39",
+   "branch": "(?:고|며|지만|면서|아서|어서)\\s*,",
+   "sample": "고,",
+   "verdict": "caught",
+   "hits": [
+    "C09"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics.py:all_endings#141",
+   "branch": "(?:고|며|지만|면서|아서|어서)(?:\\s*,)?",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "쉼표 비율의 분모(쉼표 없는 연결어미까지 모두)를 세는 부품. 탐지 정규식이 아니다. 이 스킬은 measure.py 가 쉼표 비율을 잰다"
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics.py:boundary_endings#146",
+   "branch": "(?:고|며|지만|면서|아서|어서)(?=[\\s,\\.!?、。]|$)",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "위와 같다 (분모)"
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_PROGRESSIVE_RE#87",
+   "branch": "고\\s*있(?:다|었|는|을|던|는다|음|었음|으며|었으며|고|어|어서|으니|기|기에|는지|을지|겠다|겠음)",
+   "sample": "고 있다",
+   "verdict": "caught",
+   "hits": [
+    "E01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_PRONOUN_RE#168",
+   "branch": "(?:그녀(?:는|가|를|의|에게|와|도|만)?|그것(?:은|이|을|의|에|에게)?|그들(?:은|이|을|의|에게|과|도)?|그(?:는|가|를|의|에게|와|도|만)(?=\\s|[\\.,!?]|$))",
+   "sample": "그녀",
+   "verdict": "caught",
+   "hits": [
+    "A13"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_DOUBLE_PARTICLE_RE#244",
+   "branch": "(?:에서의|에로의|으로의|에의|으로부터의|로부터의)",
+   "sample": "에서의",
+   "verdict": "caught",
+   "hits": [
+    "A15"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ENDING_FINAL_RE#254",
+   "branch": "([가-힣]{2})[\\.!?]\\s*$",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "문장 끝 두 음절을 떼어 반복을 세는 부품. 이 스킬은 measure.py 의 끝맺음 분류로 센다 (ending_max_run)"
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ENDING_FINAL_FALLBACK_RE#256",
+   "branch": "([가-힣])[\\.!?]\\s*$",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "위와 같다"
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ANTITHESIS_RE#664",
+   "branch": "(?:가|이)\\s*아니라",
+   "sample": "가 아니라",
+   "verdict": "caught",
+   "hits": [
+    "C01"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ANTITHESIS_RE#664",
+   "branch": "이기\\s*이전에",
+   "sample": "이기 이전에",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ANTITHESIS_RE#664",
+   "branch": "되기\\s*이전에",
+   "sample": "되기 이전에",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:_ANTITHESIS_RE#664",
+   "branch": "이기보다",
+   "sample": "이기보다",
+   "verdict": "caught",
+   "hits": [
+    "C14"
+   ],
+   "why": ""
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:adnominal_re#560",
+   "branch": "[가-힣]+(?:ㄴ|는|ㄹ|던|한|된|할|될|온|간)\\s+[가-힣]",
+   "sample": "해ㄴ 해",
+   "verdict": "rule",
+   "hits": [],
+   "why": "관형절이 세 겹 넘게 겹친 문장을 세는 부품. 갈래 하나는 거의 모든 한국어 문장에 맞아 패턴으로 둘 수 없다. 판단 규칙 R02(명사 앞 긴 꾸밈말)로 읽는다"
+  },
+  {
+   "kind": "code",
+   "key": "N:metrics_v2.py:def relative_clause_nesting#547",
+   "branch": "T5: count of sentences with relative-clause nesting depth >= 3.\n\n    Approximati",
+   "sample": null,
+   "verdict": "infra",
+   "hits": [],
+   "why": "함수 설명문이 잘못 뽑힌 것. 정규식이 아니다"
+  },
+  {
+   "kind": "code",
+   "key": "T:eval-harness.py:DACHE_ENDINGS#30",
+   "branch": "(?:다|한다|된다|있다|없다|였다|었다|겠다|이다|아니다|간다|온다|난다|진다|봤다|샀다|썼다|줬다|왔다|갔다|냈다|섰다)",
+   "sample": "다",
+   "verdict": "guard",
+   "hits": [],
+   "why": "말하기 글에 한다체가 끼어드는지 보는 것. guard 의 말의 높낮이 검문이 같은 일을 한다"
+  }
+ ]
+}

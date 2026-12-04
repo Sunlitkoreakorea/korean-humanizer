@@ -81,7 +81,33 @@ METRIC_INFO = [
     ("noun_share_pct", "명사 비율 (%)", 1),
     ("predicate_share_pct", "용언 비율 (%)", 1),
     ("josa_entropy", "조사 다양성 (엔트로피)", 2),
+    # 2026-12-04 재대조에서 더한 것. 원본 도구가 진단용으로만 둔 지표라 판정하지 않고 보여 주기만 한다.
+    ("comma_rel_pos", "쉼표의 문장 안 평균 위치 (0 처음, 1 끝)", 2),
+    ("comma_seg_eojeol", "쉼표로 나뉜 토막의 평균 길이 (어절)", 1),
+    ("long100_pct", "100자 넘는 문장 비율 (%)", 1),
+    ("para_34_pct", "3~4문장짜리 문단 비율 (%)", 1),
+    ("connective_100", "어절 100개당 연결어 (또한, 따라서, 즉, 한편, 뿐만 아니라)", 2),
+    ("informal_100", "어절 100개당 비격식 표지 (ㅋㅋ, ㅎㅎ, ㅠㅠ, ?!, ...)", 2),
+    ("self_voice_100", "어절 100개당 글쓴이 개입 표지 (솔직히, 모르겠지만, 내가 보기에)", 2),
+    ("speech_mix_paras", "말의 높낮이가 섞인 문단 수", 0),
+    ("pos_bigram_div", "품사 두 개 연쇄의 다양성", 3),
 ]
+# 새 지표의 출처와 원본이 적은 참고값. 계산 방식이 원본과 같다는 보장이 없어 판정에 쓰지 않는다.
+METRIC_REF = {
+    "comma_rel_pos": "D:2, T:dot-B-02. 원본이 인용한 KatFishNet 값: 사람 0.09, LLM 0.18",
+    "comma_seg_eojeol": "N:E-5, T:dot-B-03. 원본 값: 사람 4.35, AI 8.56어절. 8어절 넘으면 긴 절",
+    "long100_pct": "N:E-1. AI 글은 긴 문장이 드물고 길이가 고르다",
+    "para_34_pct": "N:E-3. 모든 문단이 3~4문장이면 공식처럼 보인다",
+    "connective_100": "T:dot-B-08",
+    "informal_100": "T:dot-B-09. 사람 쪽 신호. 없는 표지를 새로 넣지 않는다",
+    "self_voice_100": "N:DS-4. 사람 쪽 신호. 없는 생각을 지어 넣지 않는다",
+    "speech_mix_paras": "N:E-7, K:E-7, T:dot-09A-02. 한 문단 안에서 합니다체, 해요체, 한다체, 해체가 섞임",
+    "pos_bigram_div": "D:13. 형태소 분석기가 있을 때만",
+}
+CONNECTIVES = re.compile(r"(?<![가-힣])(또한|따라서|즉|한편)(?![가-힣])|뿐만\s?아니라")
+INFORMAL = re.compile(r"ㅋㅋ|ㅎㅎ|ㅠㅠ|ㅜㅜ|\?!|!\?|\.\.\.|…")
+SELF_VOICE = re.compile(r"솔직히|모르겠(지만|는데|다)|(내|제)가\s?보기에|개인적으로|내\s?생각엔")
+LEVELS = ("합니다체", "해요체", "한다체", "해체", "하오체")
 
 # 본인 글 기준이 없을 때 쓰는 임시 기준. (지표, 비교, 값, 근거)
 PROVISIONAL = {
@@ -222,6 +248,35 @@ def measure_blocks(blocks):
         M["pattern_hits_100"] = 100.0 * sum(c["count"] for c in cnt.values()) / n_w
     except Exception:
         pass
+    # 2026-12-04 재대조에서 더한 지표
+    pos = []
+    segs = []
+    for s in sents:
+        if "," not in s:
+            continue
+        L = max(1, len(s))
+        pos += [i / L for i, ch in enumerate(s) if ch == ","]
+        segs += [len(eojeols(x)) for x in s.split(",") if eojeols(x)]
+    M["comma_rel_pos"] = statistics.mean(pos) if pos else 0.0
+    M["comma_seg_eojeol"] = statistics.mean(segs) if segs else 0.0
+    M["long100_pct"] = 100.0 * sum(1 for s in sents if len(s) > 100) / n_s
+    M["para_34_pct"] = 100.0 * sum(1 for n in para_lens if 3 <= n <= 4) / max(1, len(para_lens))
+    M["connective_100"] = 100.0 * len(CONNECTIVES.findall(prose_text)) / n_w
+    M["informal_100"] = 100.0 * len(INFORMAL.findall(prose_text)) / n_w
+    M["self_voice_100"] = 100.0 * len(SELF_VOICE.findall(prose_text)) / n_w
+    mixed = []
+    for b in prose:
+        lv = set()
+        for s in split_sentences(strip_md(b["text"])):
+            if re.search(r"[\"“”'‘’]", s) or len(eojeols(s)) < 1:
+                continue
+            x = classify_ending(s)[2]
+            if x in LEVELS:
+                lv.add(x)
+        if len(lv) >= 2:
+            mixed.append({"line": b["line"], "levels": sorted(lv)})
+    M["speech_mix_paras"] = len(mixed)
+    M["speech_mix_detail"] = mixed
     M["hedge_count"] = len(HEDGE_MARKERS.findall(all_text))
     M["obligation_count"] = len(OBLIGATION_MARKERS.findall(all_text))
     M["negation_count"] = len(NEGATION_MARKERS.findall(all_text))
@@ -252,6 +307,9 @@ def measure_blocks(blocks):
             M["noun_share_pct"] = 100.0 * sum(1 for t in content if t.startswith("N")) / len(content)
             M["predicate_share_pct"] = 100.0 * sum(1 for t in content if t.startswith("V")) / len(content)
             M["josa_entropy"] = entropy(list(josa.values()))
+        if len(tags) >= 2:
+            bi = list(zip(tags, tags[1:]))
+            M["pos_bigram_div"] = len(set(bi)) / len(bi)
         M["tagger"] = "kiwipiepy"
     except Exception:
         M["tagger"] = "없음"
@@ -343,6 +401,8 @@ def print_report(M, flags, note):
             extra = "  [%s]" % M["ending_top_name"]
         if key == "ending_max_run" and M.get("ending_max_run_name"):
             extra = "  [%s]" % M["ending_max_run_name"]
+        if key in METRIC_REF and not mark:
+            mark = "   (참고만: %s)" % METRIC_REF[key]
         print("  %-36s %*.*f%s%s" % (desc, 7, nd, M[key], extra, mark))
     print("\n[끝맺음 분포] " + ", ".join("%s %d" % kv for kv in list(M["ending_distribution"].items())[:8]))
     print("[말의 높낮이] " + ", ".join("%s %d" % kv for kv in M["speech_levels"].items()))
